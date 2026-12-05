@@ -19,6 +19,20 @@ Building types and heights are illustrative estimates, not surveyed measurements
 - OpenStreetMap Nominatim for suburb-centre coordinates (used only when preparing the data file)
 - A static page: HTML, CSS and JavaScript, plus a small Python helper
 
+## Screenshots
+
+A pitched view of all 69 sites across greater Melbourne:
+
+![Map of Melbourne with owners-corporation sites](docs/map-3d.png)
+
+Clicking a model shows the building name, suburb and type. Building scale is indicative.
+
+![Popup with building name, suburb and type](docs/popup.png)
+
+Slow rotation of the opening view:
+
+![Rotating camera around the Melbourne map](docs/rotate.gif)
+
 ## Run it locally
 
 The page uses only relative paths, so it also works when served from a GitHub Pages project URL such as `/melbourne-oc-3d-map/`.
