@@ -266,12 +266,20 @@ function frameAll(duration) {
   }
   const bounds = new maplibregl.LngLatBounds();
   buildings.forEach((item) => bounds.extend([item.lng, item.lat]));
-  map.fitBounds(bounds, {
-    padding: { top: 130, bottom: 48, left: 40, right: 40 },
-    pitch: 52,
+  const camera = map.cameraForBounds(bounds, {
+    padding: { top: 130, bottom: 48, left: 48, right: 48 },
+    maxZoom: 11.3,
+  });
+  if (!camera) {
+    return;
+  }
+  map.easeTo({
+    center: camera.center,
+    zoom: Math.min(camera.zoom, 11.3),
     bearing: -22,
-    maxZoom: 12.2,
+    pitch: 48,
     duration: duration,
+    essential: true,
   });
 }
 
@@ -310,7 +318,7 @@ function applyLight() {
 }
 
 function bindPopup() {
-  map.on("click", "oc-sites", (event) => {
+  function openPopup(event) {
     const props = event.features[0].properties;
     const kind =
       props.type === "townhouse"
@@ -334,7 +342,9 @@ function bindPopup() {
       .setLngLat(event.lngLat)
       .setHTML(html)
       .addTo(map);
-  });
+  }
+  map.on("click", "oc-sites", openPopup);
+  map.on("click", "oc-points", openPopup);
 }
 
 map.on("load", () => {
@@ -353,6 +363,17 @@ map.on("load", () => {
         type: "geojson",
         data: { type: "FeatureCollection", features: toFeatures(buildings) },
       });
+      map.addSource("oc-points", {
+        type: "geojson",
+        data: {
+          type: "FeatureCollection",
+          features: buildings.map((item) => ({
+            type: "Feature",
+            properties: sharedProps(item),
+            geometry: { type: "Point", coordinates: [item.lng, item.lat] },
+          })),
+        },
+      });
       map.addLayer({
         id: "oc-sites",
         type: "fill-extrusion",
@@ -365,14 +386,51 @@ map.on("load", () => {
           "fill-extrusion-vertical-gradient": true,
         },
       });
+      map.addLayer({
+        id: "oc-points",
+        type: "circle",
+        source: "oc-points",
+        paint: {
+          "circle-color": ACCENT,
+          "circle-stroke-color": "#fff8f0",
+          "circle-stroke-width": 1.15,
+          "circle-radius": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            8,
+            3.2,
+            11,
+            5.5,
+            14,
+            4,
+          ],
+          "circle-opacity": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            13.2,
+            0.95,
+            14.4,
+            0,
+          ],
+          "circle-stroke-opacity": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            13.2,
+            1,
+            14.4,
+            0,
+          ],
+        },
+      });
       bindPopup();
       document.getElementById("show-all").addEventListener("click", showAll);
       if (buildings.length) {
         showAllOpening();
       }
-      map.once("idle", () => {
-        document.documentElement.dataset.mapReady = "true";
-      });
+      document.documentElement.dataset.mapReady = "true";
       requestAnimationFrame(tick);
     })
     .catch((err) => {
