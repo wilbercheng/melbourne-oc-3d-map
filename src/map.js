@@ -260,20 +260,28 @@ function fillStats(list) {
   }
 }
 
-function showAll() {
+function frameAll(duration) {
   if (!buildings.length) {
     return;
   }
-  stopRotate();
   const bounds = new maplibregl.LngLatBounds();
   buildings.forEach((item) => bounds.extend([item.lng, item.lat]));
   map.fitBounds(bounds, {
     padding: { top: 130, bottom: 48, left: 40, right: 40 },
-    pitch: 45,
-    bearing: -18,
-    maxZoom: 12.4,
-    duration: 1400,
+    pitch: 52,
+    bearing: -22,
+    maxZoom: 12.2,
+    duration: duration,
   });
+}
+
+function showAllOpening() {
+  frameAll(0);
+}
+
+function showAll() {
+  stopRotate();
+  frameAll(1400);
 }
 
 function applyLight() {
@@ -359,6 +367,9 @@ map.on("load", () => {
       });
       bindPopup();
       document.getElementById("show-all").addEventListener("click", showAll);
+      if (buildings.length) {
+        showAllOpening();
+      }
       map.once("idle", () => {
         document.documentElement.dataset.mapReady = "true";
       });
