@@ -1,10 +1,10 @@
 # Melbourne Owners Corporation Map
 
-Interactive 3D map of Melbourne owners-corporation buildings, drawn as schematic models at suburb centre.
+Interactive 3D map of Melbourne owners-corporation buildings, drawn as schematic models at suburb centre. Click a site on the map or in the list to open a small model you can turn, zoom and drag.
 
 ## Why
 
-A compact view of a property portfolio: where the sites sit across greater Melbourne, and whether each one is a townhouse row or an apartment building. The map is meant to be read at a glance, then tilted and rotated like a city model.
+A compact view of a property portfolio: where the sites sit across greater Melbourne, and whether each one is a townhouse row or an apartment building. The map is meant to be read at a glance, then tilted and rotated like a city model. The detail panel shows a closer schematic of the selected building.
 
 Building types and heights are illustrative estimates, not surveyed measurements. The page states this as: **Building scale is indicative**.
 
@@ -14,24 +14,35 @@ Building types and heights are illustrative estimates, not surveyed measurements
 
 ## Tech stack
 
-- [MapLibre GL JS](https://maplibre.org/) for the globe, camera and 3D extrusion
+- [MapLibre GL JS](https://maplibre.org/) for the map, camera and city 3D extrusion
 - [OpenFreeMap](https://openfreemap.org/) Liberty tiles, including the city's 3D buildings, with no API key
+- [three.js](https://threejs.org/) for the interactive building model in the detail panel
 - OpenStreetMap Nominatim for suburb-centre coordinates (used only when preparing the data file)
 - A static page: HTML, CSS and JavaScript, plus a small Python helper
 
+All front-end libraries are loaded from a public CDN. There is no paid API and no API key.
+
 ## Screenshots
 
-A pitched view of all 69 sites across greater Melbourne:
+A view of all 69 sites across greater Melbourne, with the searchable list:
 
-![Map of Melbourne with owners-corporation sites](docs/map-3d.png)
+![Map of Melbourne with owners-corporation sites and the building list](docs/map-3d.png)
 
-Clicking a model shows the building name, suburb and type. Building scale is indicative.
+A townhouse row in the detail panel:
 
-![Popup with building name, suburb and type](docs/popup.png)
+![Townhouse model in the detail panel](docs/model-townhouse.png)
 
-Slow rotation of the opening view:
+A 12-storey apartment model in the detail panel:
 
-![Rotating camera around the Melbourne map](docs/rotate.gif)
+![Apartment model in the detail panel](docs/model-apartment.png)
+
+Mobile layout:
+
+![Mobile layout of the map and building list](docs/mobile.png)
+
+Turning the apartment model:
+
+![Turning the selected building model](docs/model-rotate.gif)
 
 ## Run it locally
 
@@ -43,7 +54,7 @@ python3 -m http.server 8080
 
 Then open <http://127.0.0.1:8080/>.
 
-Right-drag or Ctrl-drag to rotate, and drag with the right mouse button or the pitch control to tilt. The opening view turns slowly until you touch the map. **Show all** frames every site across greater Melbourne. If `data/buildings.json` is an empty list, the city map still opens and the header reads "Portfolio data coming soon".
+Right-drag or Ctrl-drag the map to rotate, and use the pitch control to tilt. The opening view turns slowly until you touch the map. Search or filter the list, then select a building to fly to it and open the model. **Show all** frames every site across greater Melbourne. If `data/buildings.json` is an empty list, the city map still opens and the header reads "Portfolio data coming soon".
 
 ## Building data
 
@@ -57,7 +68,7 @@ To refresh the file from a CSV with columns `name`, `suburb`, `type` and `storey
 python3 tools/geocode.py path/to/buildings.csv data/buildings.json
 ```
 
-Each point is placed at the suburb centre, with a short deterministic offset so two sites in the same suburb do not sit on top of each other. Apartment models use `height = storeys × 3.2 m` with alternating floor bands. Townhouses are drawn as a short row of attached two-storey units. These shapes are schematic, and the storey heights are illustrative estimates, not surveyed. They are not real building footprints.
+Each point is placed at the suburb centre, with a short deterministic offset so two sites in the same suburb do not sit on top of each other. Apartment models use `height = storeys × 3.2 m` with alternating floor bands, windows and a roof. Townhouses are drawn as a short row of attached two-storey units. These shapes are schematic, and the storey heights are illustrative estimates, not surveyed. They are not real building footprints.
 
 ## Data privacy
 
@@ -68,11 +79,12 @@ Locations are suburb-level only. The project does not include street numbers, pl
 ```
 index.html                 page shell
 src/styles.css             layout and typography
-src/map.js                 map, models, camera and popups
+src/map.js                 map, list, camera and selection
+src/model-view.js          interactive building model
 data/suburb-centroids.json cached suburb centres
 data/buildings.json        data the page reads
 tools/geocode.py           CSV to buildings.json
-docs/                      screenshots and rotation clip
+docs/                      screenshots and rotation clips
 LICENSE                    MIT
 ```
 
