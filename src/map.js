@@ -1,3 +1,5 @@
+import { showBuildingModel, hideBuildingModel, resizeBuildingModel } from "./model-view.js";
+
 const STYLE_URL = "https://tiles.openfreemap.org/styles/liberty";
 const DATA_URL = "data/buildings.json";
 const STOREY_M = 3.2;
@@ -34,6 +36,10 @@ window.ocMap = map;
 
 let autoRotate = true;
 let buildings = [];
+let selectedId = "";
+let hoverId = "";
+let typeFilter = "all";
+let searchText = "";
 
 function stopRotate() {
   autoRotate = false;
@@ -84,9 +90,9 @@ function rectangleRing(lat, lng, width, depth, yawDeg, inset) {
     [halfW, halfD],
     [-halfW, halfD],
   ].map(([x, y]) => {
-    const east = x * cos - y * sin;
-    const north = x * sin + y * cos;
-    return metresToLngLat(lat, lng, east, north);
+    const eastM = x * cos - y * sin;
+    const northM = x * sin + y * cos;
+    return metresToLngLat(lat, lng, eastM, northM);
   });
   corners.push(corners[0]);
   return corners;
@@ -102,6 +108,7 @@ function polygonFeature(properties, ring) {
 
 function sharedProps(building) {
   return {
+    id: building.id,
     name: building.name,
     suburb: building.suburb,
     type: building.type,
@@ -241,6 +248,10 @@ function escapeHtml(value) {
     .replace(/"/g, "&quot;");
 }
 
+function typeLabel(type) {
+  return type === "townhouse" ? "Townhouse" : "Apartment building";
+}
+
 function fillStats(list) {
   const suburbs = new Set(list.map((item) => item.suburb));
   const townhouses = list.filter((item) => item.type === "townhouse").length;
@@ -260,6 +271,27 @@ function fillStats(list) {
   }
 }
 
+function panelPadding() {
+  const panel = document.getElementById("model-panel");
+  const sidebar = document.getElementById("sidebar");
+  const narrow = window.matchMedia("(max-width: 900px)").matches;
+  const panelOpen = panel && !panel.hidden;
+  if (narrow) {
+    return {
+      top: 24,
+      left: 24,
+      right: 24,
+      bottom: panelOpen ? Math.max(220, panel.offsetHeight * 0.55) : 48,
+    };
+  }
+  return {
+    top: 32,
+    left: 32,
+    right: panelOpen ? 380 : 48,
+    bottom: 48,
+  };
+}
+
 function frameAll(duration) {
   if (!buildings.length) {
     return;
@@ -267,10 +299,18 @@ function frameAll(duration) {
   const bounds = new maplibregl.LngLatBounds();
   buildings.forEach((item) => bounds.extend([item.lng, item.lat]));
   const camera = map.cameraForBounds(bounds, {
-    padding: { top: 130, bottom: 48, left: 48, right: 48 },
+    padding: panelPadding(),
     maxZoom: 11.3,
   });
   if (!camera) {
+    map.easeTo({
+      center: [144.99, -37.84],
+      zoom: 10,
+      bearing: -22,
+      pitch: 48,
+      duration: duration,
+      essential: true,
+    });
     return;
   }
   map.easeTo({
@@ -289,7 +329,149 @@ function showAllOpening() {
 
 function showAll() {
   stopRotate();
+  closeModel();
   frameAll(1400);
+}
+
+function findBuilding(id) {
+  return buildings.find((item) => item.id === id);
+}
+
+function filteredBuildings() {
+  const query = searchText.trim().toLowerCase();
+  return buildings.filter((item) => {
+    if (typeFilter !== "all" && item.type !== typeFilter) {
+      return false;
+    }
+    if (!query) {
+      return true;
+    }
+    return (
+      item.name.toLowerCase().includes(query) ||
+      item.suburb.toLowerCase().includes(query)
+    );
+  });
+}
+
+function renderList() {
+  const listEl = document.getElementById("building-list");
+  const countEl = document.getElementById("list-count");
+  const rows = filteredBuildings().slice().sort((a, b) => {
+    return a.name.localeCompare(b.name) || a.suburb.localeCompare(b.suburb);
+  });
+  listEl.innerHTML = rows
+    .map((item) => {
+      const on = item.id === selectedId ? " is-on" : "";
+      return (
+        "<li><button type=\"button\" data-id=\"" +
+        escapeHtml(item.id) +
+        "\" class=\"" +
+        on.trim() +
+        "\"><span class=\"item-name\">" +
+        escapeHtml(item.name) +
+        "</span><span class=\"item-sub\">" +
+        escapeHtml(item.suburb) +
+        "</span><span class=\"item-kind\">" +
+        escapeHtml(typeLabel(item.type)) +
+        "</span></button></li>"
+      );
+    })
+    .join("");
+  countEl.textContent =
+    rows.length === buildings.length
+      ? rows.length + " buildings"
+      : rows.length + " of " + buildings.length;
+}
+
+function setFocusSource() {
+  const features = [];
+  const hoverItem = hoverId && hoverId !== selectedId ? findBuilding(hoverId) : null;
+  const selectedItem = selectedId ? findBuilding(selectedId) : null;
+  if (hoverItem) {
+    features.push({
+      type: "Feature",
+      properties: { role: "hover" },
+      geometry: { type: "Point", coordinates: [hoverItem.lng, hoverItem.lat] },
+    });
+  }
+  if (selectedItem) {
+    features.push({
+      type: "Feature",
+      properties: { role: "selected" },
+      geometry: { type: "Point", coordinates: [selectedItem.lng, selectedItem.lat] },
+    });
+  }
+  const source = map.getSource("oc-focus");
+  if (source) {
+    source.setData({ type: "FeatureCollection", features });
+  }
+}
+
+function openModel(building) {
+  const panel = document.getElementById("model-panel");
+  document.getElementById("model-title").textContent = building.name;
+  document.getElementById("model-suburb").textContent = building.suburb;
+  document.getElementById("model-type").textContent = typeLabel(building.type);
+  panel.hidden = false;
+  document.body.classList.add("model-open");
+  showBuildingModel(building, document.getElementById("model-stage"));
+  requestAnimationFrame(() => resizeBuildingModel());
+}
+
+function closeModel() {
+  const panel = document.getElementById("model-panel");
+  if (panel) {
+    panel.hidden = true;
+  }
+  document.body.classList.remove("model-open");
+  hideBuildingModel();
+  selectedId = "";
+  setFocusSource();
+  renderList();
+}
+
+function flyToBuilding(building) {
+  stopRotate();
+  map.flyTo({
+    center: [building.lng, building.lat],
+    zoom: 16.4,
+    pitch: 58,
+    bearing: map.getBearing(),
+    duration: 1100,
+    essential: true,
+    padding: panelPadding(),
+  });
+}
+
+function selectBuilding(building, options) {
+  if (!building) {
+    return;
+  }
+  const settings = options || {};
+  selectedId = building.id;
+  hoverId = "";
+  setFocusSource();
+  renderList();
+  const row = document.querySelector('#building-list button[data-id="' + building.id + '"]');
+  if (row && typeof row.scrollIntoView === "function") {
+    row.scrollIntoView({ block: "nearest" });
+  }
+  openModel(building);
+  if (window.matchMedia("(max-width: 900px)").matches) {
+    setListOpen(false);
+  }
+  if (settings.fly !== false) {
+    flyToBuilding(building);
+  }
+}
+
+function setListOpen(open) {
+  document.body.classList.toggle("list-open", open);
+  const toggle = document.getElementById("list-toggle");
+  if (toggle) {
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.textContent = open ? "Close list" : "List";
+  }
 }
 
 function applyLight() {
@@ -317,34 +499,80 @@ function applyLight() {
   }
 }
 
-function bindPopup() {
-  function openPopup(event) {
-    const props = event.features[0].properties;
-    const kind =
-      props.type === "townhouse"
-        ? "Townhouse"
-        : props.type === "apartment"
-          ? "Apartment building"
-          : "";
-    const html =
-      '<div class="popup-card">' +
-      "<h2>" +
-      escapeHtml(props.name) +
-      "</h2>" +
-      '<p class="popup-suburb">' +
-      escapeHtml(props.suburb) +
-      "</p>" +
-      (kind
-        ? '<p class="popup-meta">' + kind + "</p>"
-        : "") +
-      "</div>";
-    new maplibregl.Popup({ closeButton: true, maxWidth: "260px", offset: 18 })
-      .setLngLat(event.lngLat)
-      .setHTML(html)
-      .addTo(map);
-  }
-  map.on("click", "oc-sites", openPopup);
-  map.on("click", "oc-points", openPopup);
+function bindMapInteraction() {
+  map.on("click", "oc-sites", (event) => {
+    const building = findBuilding(event.features[0].properties.id);
+    if (building) {
+      selectBuilding(building);
+    }
+  });
+  map.on("click", "oc-points", (event) => {
+    const building = findBuilding(event.features[0].properties.id);
+    if (building) {
+      selectBuilding(building);
+    }
+  });
+  map.on("mousemove", (event) => {
+    const hits = map.queryRenderedFeatures(event.point, {
+      layers: ["oc-points", "oc-sites"],
+    });
+    const nextId = hits.length ? hits[0].properties.id : "";
+    if (nextId !== hoverId) {
+      hoverId = nextId;
+      setFocusSource();
+    }
+  });
+  map.on("mouseleave", "oc-points", () => {
+    hoverId = "";
+    setFocusSource();
+  });
+  map.on("mouseleave", "oc-sites", () => {
+    hoverId = "";
+    setFocusSource();
+  });
+}
+
+function bindUi() {
+  document.getElementById("show-all").addEventListener("click", showAll);
+  document.getElementById("model-close").addEventListener("click", closeModel);
+  document.getElementById("list-toggle").addEventListener("click", () => {
+    setListOpen(!document.body.classList.contains("list-open"));
+  });
+  document.getElementById("building-search").addEventListener("input", (event) => {
+    searchText = event.target.value;
+    renderList();
+  });
+  document.querySelectorAll(".filter").forEach((button) => {
+    button.addEventListener("click", () => {
+      typeFilter = button.getAttribute("data-filter") || "all";
+      document.querySelectorAll(".filter").forEach((item) => {
+        item.classList.toggle("is-on", item === button);
+      });
+      renderList();
+    });
+  });
+  document.getElementById("building-list").addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-id]");
+    if (!button) {
+      return;
+    }
+    const building = findBuilding(button.getAttribute("data-id"));
+    selectBuilding(building);
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      if (!document.getElementById("model-panel").hidden) {
+        closeModel();
+      } else {
+        setListOpen(false);
+      }
+    }
+  });
+  window.addEventListener("resize", () => {
+    if (!document.getElementById("model-panel").hidden) {
+      resizeBuildingModel();
+    }
+  });
 }
 
 map.on("load", () => {
@@ -359,6 +587,8 @@ map.on("load", () => {
     .then((data) => {
       buildings = Array.isArray(data) ? data : data.buildings || [];
       fillStats(buildings);
+      renderList();
+      bindUi();
       map.addSource("oc-sites", {
         type: "geojson",
         data: { type: "FeatureCollection", features: toFeatures(buildings) },
@@ -373,6 +603,10 @@ map.on("load", () => {
             geometry: { type: "Point", coordinates: [item.lng, item.lat] },
           })),
         },
+      });
+      map.addSource("oc-focus", {
+        type: "geojson",
+        data: { type: "FeatureCollection", features: [] },
       });
       map.addLayer({
         id: "oc-sites",
@@ -425,8 +659,31 @@ map.on("load", () => {
           ],
         },
       });
-      bindPopup();
-      document.getElementById("show-all").addEventListener("click", showAll);
+      map.addLayer({
+        id: "oc-hover-ring",
+        type: "circle",
+        source: "oc-focus",
+        filter: ["==", ["get", "role"], "hover"],
+        paint: {
+          "circle-radius": 10,
+          "circle-color": "rgba(196, 92, 38, 0.18)",
+          "circle-stroke-width": 2,
+          "circle-stroke-color": "#fff8f0",
+        },
+      });
+      map.addLayer({
+        id: "oc-selected-ring",
+        type: "circle",
+        source: "oc-focus",
+        filter: ["==", ["get", "role"], "selected"],
+        paint: {
+          "circle-radius": 12,
+          "circle-color": "rgba(196, 92, 38, 0.28)",
+          "circle-stroke-width": 3,
+          "circle-stroke-color": "#c45c26",
+        },
+      });
+      bindMapInteraction();
       if (buildings.length) {
         showAllOpening();
       }
@@ -437,3 +694,9 @@ map.on("load", () => {
       document.querySelector(".tagline").textContent = err.message;
     });
 });
+
+window.ocSelectBuilding = function (id) {
+  selectBuilding(findBuilding(id));
+};
+window.ocCloseModel = closeModel;
+window.ocShowAll = showAll;

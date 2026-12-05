@@ -10,6 +10,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="src/styles.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
   </head>
   <body>
     <header class="top-bar">
@@ -37,11 +45,58 @@
           <dd id="stat-suburbs">–</dd>
         </div>
       </dl>
-      <button type="button" class="show-all" id="show-all">Show all</button>
+      <div class="top-actions">
+        <button type="button" class="list-toggle" id="list-toggle" aria-controls="sidebar" aria-expanded="false">
+          List
+        </button>
+        <button type="button" class="show-all" id="show-all">Show all</button>
+      </div>
     </header>
-    <div id="map" role="application" aria-label="Three-dimensional map of Melbourne buildings"></div>
-    <footer class="credit">by Wilber Cheng</footer>
+
+    <div class="workspace">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-head">
+          <label class="search-wrap">
+            <span>Search</span>
+            <input type="search" id="building-search" placeholder="Name or suburb" autocomplete="off">
+          </label>
+          <div class="filters" role="group" aria-label="Building type">
+            <button type="button" class="filter is-on" data-filter="all">All</button>
+            <button type="button" class="filter" data-filter="townhouse">Townhouse</button>
+            <button type="button" class="filter" data-filter="apartment">Apartment</button>
+          </div>
+          <p class="list-count" id="list-count"></p>
+        </div>
+        <ul class="building-list" id="building-list"></ul>
+      </aside>
+
+      <div class="map-wrap">
+        <div id="map" role="application" aria-label="Three-dimensional map of Melbourne buildings"></div>
+        <div class="legend" id="legend">
+          <p class="legend-title">On the map</p>
+          <p class="legend-row"><span class="swatch swatch-dot"></span> Site, at suburb centre</p>
+          <p class="legend-row"><span class="swatch swatch-town"></span> Townhouse row</p>
+          <p class="legend-row"><span class="swatch swatch-apt"></span> Apartment building</p>
+          <p class="legend-note">Building scale is indicative</p>
+        </div>
+        <footer class="credit">by Wilber Cheng</footer>
+        <section class="model-panel" id="model-panel" hidden>
+          <header class="model-head">
+            <div>
+              <h2 id="model-title"></h2>
+              <p class="model-suburb" id="model-suburb"></p>
+              <p class="model-type" id="model-type"></p>
+            </div>
+            <button type="button" class="model-close" id="model-close" aria-label="Close model">Close</button>
+          </header>
+          <div class="model-stage" id="model-stage"></div>
+          <p class="model-hint">Drag to turn · Scroll or pinch to zoom</p>
+          <p class="model-scale">Building scale is indicative</p>
+        </section>
+      </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
-    <script src="src/map.js" defer></script>
+    <script type="module" src="src/map.js"></script>
   </body>
 </html>
