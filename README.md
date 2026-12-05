@@ -35,6 +35,8 @@ Right-drag or Ctrl-drag to rotate, and drag with the right mouse button or the p
 
 The live data file is [`data/buildings.json`](data/buildings.json). Each record has `id`, `name`, `suburb`, `type` (`townhouse` or `apartment`), `storeys`, `lat` and `lng`.
 
+The current list has 69 buildings across 49 Melbourne suburbs: 36 townhouses and 33 apartment buildings. Types and storey heights are illustrative estimates, not surveyed measurements. The map labels this as "Building scale is indicative".
+
 To refresh the file from a CSV with columns `name`, `suburb`, `type` and `storeys`:
 
 ```bash

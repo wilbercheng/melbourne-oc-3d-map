@@ -1,1 +1,623 @@
-[]
+[
+  {
+    "id": "barlyn-road-mount-waverley",
+    "name": "Barlyn Road",
+    "suburb": "Mount Waverley",
+    "lat": -37.874682,
+    "lng": 145.1271,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "barossa-walk-clayton-south",
+    "name": "Barossa Walk",
+    "suburb": "Clayton South",
+    "lat": -37.93271,
+    "lng": 145.123592,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "bessemer-street-springvale",
+    "name": "Bessemer Street",
+    "suburb": "Springvale",
+    "lat": -37.950229,
+    "lng": 145.154639,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "birmingham-street-springvale",
+    "name": "Birmingham Street",
+    "suburb": "Springvale",
+    "lat": -37.948923,
+    "lng": 145.152748,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "brougham-street-box-hill",
+    "name": "Brougham Street",
+    "suburb": "Box Hill",
+    "lat": -37.820565,
+    "lng": 145.125597,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "canterbury-road-ringwood",
+    "name": "Canterbury Road",
+    "suburb": "Ringwood",
+    "lat": -37.816017,
+    "lng": 145.229917,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "cranbourne-road-frankston",
+    "name": "Cranbourne Road",
+    "suburb": "Frankston",
+    "lat": -38.146534,
+    "lng": 145.127204,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "dobson-street-ferntree-gully",
+    "name": "Dobson Street",
+    "suburb": "Ferntree Gully",
+    "lat": -37.881757,
+    "lng": 145.296052,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "dudley-street-mitcham",
+    "name": "Dudley Street",
+    "suburb": "Mitcham",
+    "lat": -37.817162,
+    "lng": 145.192278,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "dunkinson-street-narre-warren",
+    "name": "Dunkinson Street",
+    "suburb": "Narre Warren",
+    "lat": -38.028191,
+    "lng": 145.304043,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "durward-avenue-glen-waverley",
+    "name": "Durward Avenue",
+    "suburb": "Glen Waverley",
+    "lat": -37.880586,
+    "lng": 145.163026,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "efron-street-nunawading",
+    "name": "Efron Street",
+    "suburb": "Nunawading",
+    "lat": -37.820189,
+    "lng": 145.174253,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "salmon-street-port-melbourne",
+    "name": "Salmon Street",
+    "suburb": "Port Melbourne",
+    "lat": -37.833378,
+    "lng": 144.920957,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "vasey-avenue-mount-waverley",
+    "name": "Vasey Avenue",
+    "suburb": "Mount Waverley",
+    "lat": -37.876321,
+    "lng": 145.128112,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "wridgway-avenue-burwood",
+    "name": "Wridgway Avenue",
+    "suburb": "Burwood",
+    "lat": -37.851801,
+    "lng": 145.079726,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "archibald-street-box-hill",
+    "name": "Archibald Street",
+    "suburb": "Box Hill",
+    "lat": -37.821899,
+    "lng": 145.125035,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "balmoral-avenue-templestowe-lower",
+    "name": "Balmoral Avenue",
+    "suburb": "Templestowe Lower",
+    "lat": -37.764234,
+    "lng": 145.111628,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "brice-avenue-mooroolbark",
+    "name": "Brice Avenue",
+    "suburb": "Mooroolbark",
+    "lat": -37.784696,
+    "lng": 145.313974,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "bruce-street-box-hill",
+    "name": "Bruce Street",
+    "suburb": "Box Hill",
+    "lat": -37.822369,
+    "lng": 145.126535,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "brunswick-road-mitcham",
+    "name": "Brunswick Road",
+    "suburb": "Mitcham",
+    "lat": -37.818943,
+    "lng": 145.193465,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "celeste-walk-clayton-south",
+    "name": "Celeste Walk",
+    "suburb": "Clayton South",
+    "lat": -37.931269,
+    "lng": 145.125432,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "deepdene-road-deepdene",
+    "name": "Deepdene Road",
+    "suburb": "Deepdene",
+    "lat": -37.812325,
+    "lng": 145.067191,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "devon-drive-blackburn-north",
+    "name": "Devon Drive",
+    "suburb": "Blackburn North",
+    "lat": -37.805767,
+    "lng": 145.155126,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "dohertys-road-laverton-north",
+    "name": "Dohertys Road",
+    "suburb": "Laverton North",
+    "lat": -37.830252,
+    "lng": 144.787764,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "foundation-boulevard-burwood-east",
+    "name": "Foundation Boulevard",
+    "suburb": "Burwood East",
+    "lat": -37.854294,
+    "lng": 145.150303,
+    "type": "apartment",
+    "storeys": 12
+  },
+  {
+    "id": "grimshaw-street-greensborough",
+    "name": "Grimshaw Street",
+    "suburb": "Greensborough",
+    "lat": -37.704223,
+    "lng": 145.107177,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "harcrest-boulevard-wantirna-south",
+    "name": "Harcrest Boulevard",
+    "suburb": "Wantirna South",
+    "lat": -37.874683,
+    "lng": 145.222088,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "irving-avenue-box-hill",
+    "name": "Irving Avenue",
+    "suburb": "Box Hill",
+    "lat": -37.821233,
+    "lng": 145.127296,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "james-street-bayswater",
+    "name": "James Street",
+    "suburb": "Bayswater",
+    "lat": -37.841044,
+    "lng": 145.267359,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "jamieson-avenue-rowville",
+    "name": "Jamieson Avenue",
+    "suburb": "Rowville",
+    "lat": -37.922912,
+    "lng": 145.244557,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "king-street-bayswater",
+    "name": "King Street",
+    "suburb": "Bayswater",
+    "lat": -37.842456,
+    "lng": 145.269049,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "lindsay-street-brighton",
+    "name": "Lindsay Street",
+    "suburb": "Brighton",
+    "lat": -37.908544,
+    "lng": 144.99666,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "may-park-avenue-ashwood",
+    "name": "May Park Avenue",
+    "suburb": "Ashwood",
+    "lat": -37.866062,
+    "lng": 145.101653,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "moore-road-vermont",
+    "name": "Moore Road",
+    "suburb": "Vermont",
+    "lat": -37.838483,
+    "lng": 145.197179,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "morton-street-clayton",
+    "name": "Morton Street",
+    "suburb": "Clayton",
+    "lat": -37.916184,
+    "lng": 145.132211,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "nepean-highway-chelsea",
+    "name": "Nepean Highway",
+    "suburb": "Chelsea",
+    "lat": -38.049288,
+    "lng": 145.12196,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "permas-way-truganina",
+    "name": "Permas Way",
+    "suburb": "Truganina",
+    "lat": -37.809496,
+    "lng": 144.720541,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "quest-frankston-frankston",
+    "name": "Quest Frankston",
+    "suburb": "Frankston",
+    "lat": -38.144969,
+    "lng": 145.125656,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "saltbush-court-rowville",
+    "name": "Saltbush Court",
+    "suburb": "Rowville",
+    "lat": -37.924454,
+    "lng": 145.243816,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "spenser-street-st-kilda",
+    "name": "Spenser Street",
+    "suburb": "St Kilda",
+    "lat": -37.863969,
+    "lng": 144.980871,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "stud-road-rowville",
+    "name": "Stud Road",
+    "suburb": "Rowville",
+    "lat": -37.924274,
+    "lng": 145.245854,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "stud-road-scoresby",
+    "name": "Stud Road",
+    "suburb": "Scoresby",
+    "lat": -37.902042,
+    "lng": 145.217289,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "studley-park-road-kew",
+    "name": "Studley Park Road",
+    "suburb": "Kew",
+    "lat": -37.803656,
+    "lng": 145.032132,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "terrara-road-vermont",
+    "name": "Terrara Road",
+    "suburb": "Vermont",
+    "lat": -37.837438,
+    "lng": 145.199428,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "white-road-wantirna-south",
+    "name": "White Road",
+    "suburb": "Wantirna South",
+    "lat": -37.8729,
+    "lng": 145.221418,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "ashburn-grove-ashburton",
+    "name": "Ashburn Grove",
+    "suburb": "Ashburton",
+    "lat": -37.861368,
+    "lng": 145.081572,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "david-street-dandenong",
+    "name": "David Street",
+    "suburb": "Dandenong",
+    "lat": -37.989124,
+    "lng": 145.210263,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "elizabeth-street-doncaster-east",
+    "name": "Elizabeth Street",
+    "suburb": "Doncaster East",
+    "lat": -37.778583,
+    "lng": 145.16517,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "eton-bundoora",
+    "name": "Eton",
+    "suburb": "Bundoora",
+    "lat": -37.698294,
+    "lng": 145.058475,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "eton-ii-bundoora",
+    "name": "Eton II",
+    "suburb": "Bundoora",
+    "lat": -37.698076,
+    "lng": 145.060968,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "eucumbene-drive-ravenhall",
+    "name": "Eucumbene Drive",
+    "suburb": "Ravenhall",
+    "lat": -37.77485,
+    "lng": 144.736898,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "fairbairn-road-sunshine-west",
+    "name": "Fairbairn Road",
+    "suburb": "Sunshine West",
+    "lat": -37.798846,
+    "lng": 144.811653,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "frankcom-street-blackburn",
+    "name": "Frankcom Street",
+    "suburb": "Blackburn",
+    "lat": -37.820346,
+    "lng": 145.149138,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "gladstone-street-kew",
+    "name": "Gladstone Street",
+    "suburb": "Kew",
+    "lat": -37.803002,
+    "lng": 145.034401,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "hall-road-carrum-downs",
+    "name": "Hall Road",
+    "suburb": "Carrum Downs",
+    "lat": -38.099925,
+    "lng": 145.178166,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "huntingdale-road-mount-waverley",
+    "name": "Huntingdale Road",
+    "suburb": "Mount Waverley",
+    "lat": -37.874725,
+    "lng": 145.129202,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "japaddy-street-mordialloc",
+    "name": "Japaddy Street",
+    "suburb": "Mordialloc",
+    "lat": -38.005934,
+    "lng": 145.086386,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "jells-road-wheelers-hill",
+    "name": "Jells Road",
+    "suburb": "Wheelers Hill",
+    "lat": -37.911023,
+    "lng": 145.189393,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "lilydale-grove-hawthorn-east",
+    "name": "Lilydale Grove",
+    "suburb": "Hawthorn East",
+    "lat": -37.831088,
+    "lng": 145.050828,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "maroondah-highway-lilydale",
+    "name": "Maroondah Highway",
+    "suburb": "Lilydale",
+    "lat": -37.756999,
+    "lng": 145.345012,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "merrilong-street-ringwood-east",
+    "name": "Merrilong Street",
+    "suburb": "Ringwood East",
+    "lat": -37.811224,
+    "lng": 145.249459,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "montclair-avenue-glen-waverley",
+    "name": "Montclair Avenue",
+    "suburb": "Glen Waverley",
+    "lat": -37.878614,
+    "lng": 145.162867,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "moore-street-moonee-ponds",
+    "name": "Moore Street",
+    "suburb": "Moonee Ponds",
+    "lat": -37.765332,
+    "lng": 144.919075,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "philip-street-heathmont",
+    "name": "Philip Street",
+    "suburb": "Heathmont",
+    "lat": -37.828461,
+    "lng": 145.243691,
+    "type": "townhouse",
+    "storeys": 2
+  },
+  {
+    "id": "quest-dandenong-dandenong",
+    "name": "Quest Dandenong",
+    "suburb": "Dandenong",
+    "lat": -37.991003,
+    "lng": 145.20945,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "quest-mont-albert-mont-albert",
+    "name": "Quest Mont Albert",
+    "suburb": "Mont Albert",
+    "lat": -37.817364,
+    "lng": 145.108481,
+    "type": "apartment",
+    "storeys": 5
+  },
+  {
+    "id": "stud-road-wantirna",
+    "name": "Stud Road",
+    "suburb": "Wantirna",
+    "lat": -37.852002,
+    "lng": 145.225117,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "stud-road-scoresby-2",
+    "name": "Stud Road",
+    "suburb": "Scoresby",
+    "lat": -37.90322,
+    "lng": 145.219375,
+    "type": "apartment",
+    "storeys": 3
+  },
+  {
+    "id": "toinette-court-doncaster-east",
+    "name": "Toinette Court",
+    "suburb": "Doncaster East",
+    "lat": -37.779126,
+    "lng": 145.162766,
+    "type": "townhouse",
+    "storeys": 2
+  }
+]

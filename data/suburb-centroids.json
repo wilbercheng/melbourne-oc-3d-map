@@ -1,0 +1,247 @@
+{
+  "ashburton": {
+    "lat": -37.8620025,
+    "lng": 145.0814007,
+    "suburb": "Ashburton"
+  },
+  "ashwood": {
+    "lat": -37.866672,
+    "lng": 145.1022346,
+    "suburb": "Ashwood"
+  },
+  "bayswater": {
+    "lat": -37.841739,
+    "lng": 145.2681208,
+    "suburb": "Bayswater"
+  },
+  "blackburn": {
+    "lat": -37.8201372,
+    "lng": 145.1500496,
+    "suburb": "Blackburn"
+  },
+  "blackburn north": {
+    "lat": -37.8053801,
+    "lng": 145.154324,
+    "suburb": "Blackburn North"
+  },
+  "box hill": {
+    "lat": -37.8215116,
+    "lng": 145.1261267,
+    "suburb": "Box Hill"
+  },
+  "brighton": {
+    "lat": -37.9081962,
+    "lng": 144.9957991,
+    "suburb": "Brighton"
+  },
+  "bundoora": {
+    "lat": -37.6982468,
+    "lng": 145.0596757,
+    "suburb": "Bundoora"
+  },
+  "burwood": {
+    "lat": -37.851671,
+    "lng": 145.0805767,
+    "suburb": "Burwood"
+  },
+  "burwood east": {
+    "lat": -37.8535935,
+    "lng": 145.150423,
+    "suburb": "Burwood East"
+  },
+  "carrum downs": {
+    "lat": -38.1003312,
+    "lng": 145.1788657,
+    "suburb": "Carrum Downs"
+  },
+  "chelsea": {
+    "lat": -38.0497386,
+    "lng": 145.121407,
+    "suburb": "Chelsea"
+  },
+  "clayton": {
+    "lat": -37.9158025,
+    "lng": 145.1313859,
+    "suburb": "Clayton"
+  },
+  "clayton south": {
+    "lat": -37.9320359,
+    "lng": 145.1245064,
+    "suburb": "Clayton South"
+  },
+  "dandenong": {
+    "lat": -37.990119,
+    "lng": 145.2098421,
+    "suburb": "Dandenong"
+  },
+  "deepdene": {
+    "lat": -37.8121234,
+    "lng": 145.0664377,
+    "suburb": "Deepdene"
+  },
+  "doncaster east": {
+    "lat": -37.7788744,
+    "lng": 145.1638815,
+    "suburb": "Doncaster East"
+  },
+  "ferntree gully": {
+    "lat": -37.8815825,
+    "lng": 145.2951466,
+    "suburb": "Ferntree Gully"
+  },
+  "frankston": {
+    "lat": -38.1457064,
+    "lng": 145.1263742,
+    "suburb": "Frankston"
+  },
+  "glen waverley": {
+    "lat": -37.8796677,
+    "lng": 145.1629162,
+    "suburb": "Glen Waverley"
+  },
+  "greensborough": {
+    "lat": -37.7037383,
+    "lng": 145.1079105,
+    "suburb": "Greensborough"
+  },
+  "hawthorn east": {
+    "lat": -37.8313785,
+    "lng": 145.0499797,
+    "suburb": "Hawthorn East"
+  },
+  "heathmont": {
+    "lat": -37.8283636,
+    "lng": 145.244577,
+    "suburb": "Heathmont"
+  },
+  "kew": {
+    "lat": -37.8033586,
+    "lng": 145.0333285,
+    "suburb": "Kew"
+  },
+  "laverton north": {
+    "lat": -37.8300705,
+    "lng": 144.7869487,
+    "suburb": "Laverton North"
+  },
+  "lilydale": {
+    "lat": -37.7571573,
+    "lng": 145.3458665,
+    "suburb": "Lilydale"
+  },
+  "mitcham": {
+    "lat": -37.8180929,
+    "lng": 145.1928003,
+    "suburb": "Mitcham"
+  },
+  "mont albert": {
+    "lat": -37.8175479,
+    "lng": 145.1075721,
+    "suburb": "Mont Albert"
+  },
+  "moonee ponds": {
+    "lat": -37.765935,
+    "lng": 144.9192614,
+    "suburb": "Moonee Ponds"
+  },
+  "mooroolbark": {
+    "lat": -37.784697,
+    "lng": 145.3131856,
+    "suburb": "Mooroolbark"
+  },
+  "mordialloc": {
+    "lat": -38.0059125,
+    "lng": 145.0872801,
+    "suburb": "Mordialloc"
+  },
+  "mount waverley": {
+    "lat": -37.8752637,
+    "lng": 145.1281258,
+    "suburb": "Mount Waverley"
+  },
+  "narre warren": {
+    "lat": -38.0275167,
+    "lng": 145.3037408,
+    "suburb": "Narre Warren"
+  },
+  "nunawading": {
+    "lat": -37.820503,
+    "lng": 145.1751332,
+    "suburb": "Nunawading"
+  },
+  "port melbourne": {
+    "lat": -37.8333613,
+    "lng": 144.9219203,
+    "suburb": "Port Melbourne"
+  },
+  "ravenhall": {
+    "lat": -37.7754956,
+    "lng": 144.7366326,
+    "suburb": "Ravenhall"
+  },
+  "ringwood": {
+    "lat": -37.8158726,
+    "lng": 145.2291113,
+    "suburb": "Ringwood"
+  },
+  "ringwood east": {
+    "lat": -37.811709,
+    "lng": 145.2500979,
+    "suburb": "Ringwood East"
+  },
+  "rowville": {
+    "lat": -37.9239267,
+    "lng": 145.2447672,
+    "suburb": "Rowville"
+  },
+  "scoresby": {
+    "lat": -37.9025786,
+    "lng": 145.2183066,
+    "suburb": "Scoresby"
+  },
+  "springvale": {
+    "lat": -37.9495892,
+    "lng": 145.1537826,
+    "suburb": "Springvale"
+  },
+  "st kilda": {
+    "lat": -37.8638261,
+    "lng": 144.981637,
+    "suburb": "St Kilda"
+  },
+  "sunshine west": {
+    "lat": -37.7983442,
+    "lng": 144.8110919,
+    "suburb": "Sunshine West"
+  },
+  "templestowe lower": {
+    "lat": -37.7638749,
+    "lng": 145.1122762,
+    "suburb": "Templestowe Lower"
+  },
+  "truganina": {
+    "lat": -37.8089015,
+    "lng": 144.721139,
+    "suburb": "Truganina"
+  },
+  "vermont": {
+    "lat": -37.8379913,
+    "lng": 145.19836,
+    "suburb": "Vermont"
+  },
+  "wantirna": {
+    "lat": -37.8523357,
+    "lng": 145.2259721,
+    "suburb": "Wantirna"
+  },
+  "wantirna south": {
+    "lat": -37.8737902,
+    "lng": 145.2217475,
+    "suburb": "Wantirna South"
+  },
+  "wheelers hill": {
+    "lat": -37.9103266,
+    "lng": 145.1895175,
+    "suburb": "Wheelers Hill"
+  }
+}
