@@ -278,28 +278,62 @@ function ensureScene(container) {
   controls.enablePan = true;
   controls.addEventListener("start", () => {
     controls.autoRotate = false;
+    allowAutoFit = false;
   });
 
   resizeObserver = new ResizeObserver(() => resizeBuildingModel());
   resizeObserver.observe(container);
 }
 
-function frameObject(width, depth, height) {
-  const footprint = Math.max(width, depth);
-  const tall = height > footprint * 0.8;
-  const distance = tall
-    ? Math.max(height * 2.05, footprint * 1.2)
-    : Math.max(footprint * 1.95, height * 2.8, 20);
-  const camY = tall ? height * 0.58 : height * 0.52 + 2.0;
-  const targetY = tall ? height * 0.46 : height * 0.36;
-  camera.fov = tall ? 36 : 40;
-  camera.position.set(distance * 0.82, camY, distance * 1.02);
-  controls.target.set(0, targetY, 0);
-  controls.minDistance = Math.max(6, footprint * 0.45);
-  controls.maxDistance = distance * 4;
-  camera.near = 0.1;
-  camera.far = 800;
+const VIEW_DIR = new THREE.Vector3(1, 0.58, 1).normalize();
+const FIT_MARGIN = 1.22;
+let fitSubject = null;
+let allowAutoFit = false;
+
+function fitCameraToObject(object) {
+  if (!camera || !controls || !object) {
+    return;
+  }
+  object.updateWorldMatrix(true, true);
+  const box = new THREE.Box3().setFromObject(object);
+  if (box.isEmpty()) {
+    return;
+  }
+  const center = box.getCenter(new THREE.Vector3());
+  const corners = [
+    new THREE.Vector3(box.min.x, box.min.y, box.min.z),
+    new THREE.Vector3(box.min.x, box.min.y, box.max.z),
+    new THREE.Vector3(box.min.x, box.max.y, box.min.z),
+    new THREE.Vector3(box.min.x, box.max.y, box.max.z),
+    new THREE.Vector3(box.max.x, box.min.y, box.min.z),
+    new THREE.Vector3(box.max.x, box.min.y, box.max.z),
+    new THREE.Vector3(box.max.x, box.max.y, box.min.z),
+    new THREE.Vector3(box.max.x, box.max.y, box.max.z),
+  ];
+  const dir = VIEW_DIR.clone();
+  const worldUp = new THREE.Vector3(0, 1, 0);
+  const right = new THREE.Vector3().crossVectors(worldUp, dir).normalize();
+  const up = new THREE.Vector3().crossVectors(dir, right).normalize();
+  let maxX = 0;
+  let maxY = 0;
+  for (let i = 0; i < corners.length; i += 1) {
+    const offset = corners[i].sub(center);
+    maxX = Math.max(maxX, Math.abs(offset.dot(right)));
+    maxY = Math.max(maxY, Math.abs(offset.dot(up)));
+  }
+  camera.fov = 36;
+  const aspect = Math.max(0.2, camera.aspect || 1);
+  const halfFovY = THREE.MathUtils.degToRad(camera.fov) / 2;
+  const halfFovX = Math.atan(Math.tan(halfFovY) * aspect);
+  const distance =
+    Math.max(maxY / Math.tan(halfFovY), maxX / Math.tan(halfFovX)) * FIT_MARGIN;
+  camera.position.copy(center).addScaledVector(dir, distance);
+  camera.near = Math.max(0.1, distance / 80);
+  camera.far = Math.max(500, distance * 8);
   camera.updateProjectionMatrix();
+  controls.target.copy(center);
+  controls.minDistance = Math.max(2, distance * 0.35);
+  controls.maxDistance = distance * 5;
   controls.update();
 }
 
@@ -325,9 +359,13 @@ export function showBuildingModel(building, container) {
   root.add(model.group);
   scene.add(root);
   currentRoot = root;
-  frameObject(model.width, model.depth, model.height);
+  fitSubject = model.group;
+  allowAutoFit = true;
   controls.autoRotate = true;
   resizeBuildingModel();
+  requestAnimationFrame(() => {
+    resizeBuildingModel();
+  });
   if (!frameId) {
     frameId = requestAnimationFrame(tick);
   }
@@ -349,6 +387,9 @@ export function resizeBuildingModel() {
   camera.aspect = width / height;
   camera.updateProjectionMatrix();
   renderer.setSize(width, height, false);
+  if (allowAutoFit && fitSubject) {
+    fitCameraToObject(fitSubject);
+  }
 }
 
 export function disposeBuildingModel() {
@@ -372,6 +413,8 @@ export function disposeBuildingModel() {
   scene = null;
   camera = null;
   stageEl = null;
+  fitSubject = null;
+  allowAutoFit = false;
 }
 
 export function setModelSpin(on) {

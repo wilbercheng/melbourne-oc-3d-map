@@ -36,6 +36,10 @@ A 12-storey apartment model in the detail panel:
 
 ![Apartment model in the detail panel](docs/model-apartment.png)
 
+A 5-storey apartment model in the detail panel:
+
+![Five-storey apartment model in the detail panel](docs/model-apartment-5.png)
+
 Mobile layout:
 
 ![Mobile layout of the map and building list](docs/mobile.png)
