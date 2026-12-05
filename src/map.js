@@ -252,6 +252,142 @@ function typeLabel(type) {
   return type === "townhouse" ? "Townhouse" : "Apartment building";
 }
 
+function formatMoney(value) {
+  const number = Number(value);
+  if (!Number.isFinite(number)) {
+    return "—";
+  }
+  const sign = number < 0 ? "-" : "";
+  const absolute = Math.abs(number);
+  const [whole, fraction] = absolute.toFixed(2).split(".");
+  const grouped = whole.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  const amount = fraction === "00" ? grouped : grouped + "." + fraction;
+  return sign + "$" + amount;
+}
+
+function formatBudget(budget) {
+  if (!budget) {
+    return "—";
+  }
+  const hasAdmin = budget.admin != null;
+  const hasMaint = budget.maint != null;
+  const hasTotal = budget.total != null;
+  if (!hasAdmin && !hasTotal) {
+    return "—";
+  }
+  const parts = [];
+  if (hasAdmin && hasMaint) {
+    parts.push("Admin fund " + formatMoney(budget.admin));
+    parts.push("Maintenance fund " + formatMoney(budget.maint));
+    if (hasTotal) {
+      let total = "total " + formatMoney(budget.total);
+      if (budget.gst === "plus") {
+        total += " +GST";
+      }
+      parts.push(total);
+    } else if (budget.gst === "plus") {
+      parts[0] += " +GST";
+    }
+  } else if (hasAdmin) {
+    let admin = "Admin fund " + formatMoney(budget.admin);
+    if (budget.gst === "plus") {
+      admin += " +GST";
+    }
+    parts.push(admin);
+  } else {
+    let total = formatMoney(budget.total);
+    if (budget.gst === "plus") {
+      total += " +GST";
+    }
+    parts.push(total);
+  }
+  if (budget.gst === "free") {
+    parts.push("GST-free");
+  }
+  if (budget.status) {
+    parts.push(budget.status);
+  }
+  if (budget.pastYear) {
+    parts.push("Past year");
+  }
+  if (budget.period) {
+    parts.push(budget.period);
+  }
+  if (budget.noMaintFund) {
+    parts.push("no Maintenance Fund");
+  } else if (budget.maintZero) {
+    parts.push("Maintenance Fund $0");
+  }
+  return parts.join(" · ");
+}
+
+function buildingLotTotal(building) {
+  const groups = building.ocs;
+  if (Array.isArray(groups) && groups.length) {
+    const primary = groups.find((item) => item.oc === "OC1");
+    if (primary && primary.lots != null) {
+      return Number(primary.lots) || 0;
+    }
+    return groups.reduce((sum, item) => sum + (Number(item.lots) || 0), 0);
+  }
+  if (building.lots == null) {
+    return 0;
+  }
+  return Number(building.lots) || 0;
+}
+
+function addFact(list, label, value) {
+  const wrap = document.createElement("div");
+  wrap.className = "fact";
+  const term = document.createElement("dt");
+  term.textContent = label;
+  const detail = document.createElement("dd");
+  detail.textContent = value;
+  if (value === "—") {
+    detail.classList.add("is-empty");
+  }
+  wrap.append(term, detail);
+  list.append(wrap);
+}
+
+function fillModelFacts(building) {
+  const list = document.getElementById("model-facts");
+  if (!list) {
+    return;
+  }
+  list.replaceChildren();
+  const groups = Array.isArray(building.ocs) ? building.ocs : null;
+  if (groups && groups.length) {
+    const lotLine = groups
+      .map((item) => {
+        const label = item.oc || "Lots";
+        const value = item.lots != null ? String(item.lots) : "—";
+        return label + " " + value;
+      })
+      .join(" · ");
+    addFact(list, "Lots", lotLine);
+    if (groups.length > 1) {
+      const total = buildingLotTotal(building);
+      addFact(list, "Total lots", total ? String(total) : "—");
+    }
+    const withBudget = groups.filter((item) => item.budget);
+    if (withBudget.length) {
+      withBudget.forEach((item) => {
+        addFact(
+          list,
+          item.oc ? item.oc + " budget" : "Annual budget",
+          formatBudget(item.budget)
+        );
+      });
+    } else {
+      addFact(list, "Annual budget", "—");
+    }
+    return;
+  }
+  addFact(list, "Lots", building.lots != null ? String(building.lots) : "—");
+  addFact(list, "Annual budget", formatBudget(building.budget));
+}
+
 function fillStats(list) {
   const suburbs = new Set(list.map((item) => item.suburb));
   const townhouses = list.filter((item) => item.type === "townhouse").length;
@@ -260,11 +396,24 @@ function fillStats(list) {
   document.getElementById("stat-townhouses").textContent = String(townhouses);
   document.getElementById("stat-apartments").textContent = String(apartments);
   document.getElementById("stat-suburbs").textContent = String(suburbs.size);
+  const lotsEl = document.getElementById("stat-lots");
+  if (lotsEl) {
+    const lots = list.reduce((sum, item) => sum + buildingLotTotal(item), 0);
+    lotsEl.textContent = list.length ? String(lots) : "–";
+  }
   const scaleNote = document.getElementById("scale-note");
+  const lotsNote = document.getElementById("lots-note");
+  const budgetNote = document.getElementById("budget-note");
   const emptyNote = document.getElementById("empty-note");
   const hasData = list.length > 0;
   if (scaleNote) {
     scaleNote.hidden = !hasData;
+  }
+  if (lotsNote) {
+    lotsNote.hidden = !hasData;
+  }
+  if (budgetNote) {
+    budgetNote.hidden = !hasData;
   }
   if (emptyNote) {
     emptyNote.hidden = hasData;
@@ -412,6 +561,7 @@ function openModel(building) {
   document.getElementById("model-title").textContent = building.name;
   document.getElementById("model-suburb").textContent = building.suburb;
   document.getElementById("model-type").textContent = typeLabel(building.type);
+  fillModelFacts(building);
   panel.hidden = false;
   document.body.classList.add("model-open");
   showBuildingModel(building, document.getElementById("model-stage"));

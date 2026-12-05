@@ -6,7 +6,8 @@
     "lat": -37.874682,
     "lng": 145.1271,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "barossa-walk-clayton-south",
@@ -15,7 +16,8 @@
     "lat": -37.93271,
     "lng": 145.123592,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 5
   },
   {
     "id": "bessemer-street-springvale",
@@ -24,7 +26,8 @@
     "lat": -37.950229,
     "lng": 145.154639,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 4
   },
   {
     "id": "birmingham-street-springvale",
@@ -33,7 +36,8 @@
     "lat": -37.948923,
     "lng": 145.152748,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "brougham-street-box-hill",
@@ -42,7 +46,8 @@
     "lat": -37.820565,
     "lng": 145.125597,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 4
   },
   {
     "id": "canterbury-road-ringwood",
@@ -51,7 +56,8 @@
     "lat": -37.816017,
     "lng": 145.229917,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 4
   },
   {
     "id": "cranbourne-road-frankston",
@@ -60,7 +66,8 @@
     "lat": -38.146534,
     "lng": 145.127204,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "dobson-street-ferntree-gully",
@@ -69,7 +76,8 @@
     "lat": -37.881757,
     "lng": 145.296052,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "dudley-street-mitcham",
@@ -78,7 +86,8 @@
     "lat": -37.817162,
     "lng": 145.192278,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "dunkinson-street-narre-warren",
@@ -87,7 +96,8 @@
     "lat": -38.028191,
     "lng": 145.304043,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "durward-avenue-glen-waverley",
@@ -96,7 +106,8 @@
     "lat": -37.880586,
     "lng": 145.163026,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "efron-street-nunawading",
@@ -105,7 +116,8 @@
     "lat": -37.820189,
     "lng": 145.174253,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 4
   },
   {
     "id": "salmon-street-port-melbourne",
@@ -114,7 +126,8 @@
     "lat": -37.833378,
     "lng": 144.920957,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 2
   },
   {
     "id": "vasey-avenue-mount-waverley",
@@ -123,7 +136,8 @@
     "lat": -37.876321,
     "lng": 145.128112,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "wridgway-avenue-burwood",
@@ -132,7 +146,8 @@
     "lat": -37.851801,
     "lng": 145.079726,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "archibald-street-box-hill",
@@ -141,7 +156,16 @@
     "lat": -37.821899,
     "lng": 145.125035,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 64,
+    "budget": {
+      "admin": 190000,
+      "maint": 52451,
+      "total": 242451,
+      "status": "Adopted",
+      "period": "Apr 2025 – Mar 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "balmoral-avenue-templestowe-lower",
@@ -150,7 +174,14 @@
     "lat": -37.764234,
     "lng": 145.111628,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3,
+    "budget": {
+      "admin": 6600,
+      "status": "Adopted",
+      "period": "Jul 2025 – Jun 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "brice-avenue-mooroolbark",
@@ -159,7 +190,8 @@
     "lat": -37.784696,
     "lng": 145.313974,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 24
   },
   {
     "id": "bruce-street-box-hill",
@@ -168,7 +200,15 @@
     "lat": -37.822369,
     "lng": 145.126535,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 47,
+    "budget": {
+      "admin": 95500,
+      "gst": "plus",
+      "status": "Adopted",
+      "period": "2025",
+      "pastYear": true
+    }
   },
   {
     "id": "brunswick-road-mitcham",
@@ -177,7 +217,8 @@
     "lat": -37.818943,
     "lng": 145.193465,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "celeste-walk-clayton-south",
@@ -186,7 +227,8 @@
     "lat": -37.931269,
     "lng": 145.125432,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 24
   },
   {
     "id": "deepdene-road-deepdene",
@@ -195,7 +237,8 @@
     "lat": -37.812325,
     "lng": 145.067191,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 5
   },
   {
     "id": "devon-drive-blackburn-north",
@@ -204,7 +247,14 @@
     "lat": -37.805767,
     "lng": 145.155126,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3,
+    "budget": {
+      "admin": 4500,
+      "status": "Adopted",
+      "period": "Jul 2025 – Jun 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "dohertys-road-laverton-north",
@@ -213,7 +263,14 @@
     "lat": -37.830252,
     "lng": 144.787764,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 36,
+    "budget": {
+      "admin": 62500,
+      "status": "Adopted",
+      "period": "from 1 Mar 2026",
+      "noMaintFund": true
+    }
   },
   {
     "id": "foundation-boulevard-burwood-east",
@@ -222,7 +279,21 @@
     "lat": -37.854294,
     "lng": 145.150303,
     "type": "apartment",
-    "storeys": 12
+    "storeys": 12,
+    "ocs": [
+      {
+        "oc": "OC1",
+        "lots": 227
+      },
+      {
+        "oc": "OC2",
+        "lots": 133
+      },
+      {
+        "oc": "OC3",
+        "lots": 94
+      }
+    ]
   },
   {
     "id": "grimshaw-street-greensborough",
@@ -231,7 +302,17 @@
     "lat": -37.704223,
     "lng": 145.107177,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "ocs": [
+      {
+        "oc": "OC1",
+        "lots": 6
+      },
+      {
+        "oc": "OC2",
+        "lots": 5
+      }
+    ]
   },
   {
     "id": "harcrest-boulevard-wantirna-south",
@@ -240,7 +321,14 @@
     "lat": -37.874683,
     "lng": 145.222088,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 7,
+    "budget": {
+      "admin": 190000,
+      "status": "Proposed",
+      "period": "Jul 2025 – Jun 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "irving-avenue-box-hill",
@@ -249,7 +337,8 @@
     "lat": -37.821233,
     "lng": 145.127296,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 40
   },
   {
     "id": "james-street-bayswater",
@@ -258,7 +347,14 @@
     "lat": -37.841044,
     "lng": 145.267359,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 18,
+    "budget": {
+      "admin": 30000,
+      "status": "Proposed",
+      "period": "Dec 2025 – Nov 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "jamieson-avenue-rowville",
@@ -267,7 +363,14 @@
     "lat": -37.922912,
     "lng": 145.244557,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 4,
+    "budget": {
+      "admin": 7757.5,
+      "gst": "free",
+      "status": "Adopted",
+      "period": "Jul 2026 – Jun 2027"
+    }
   },
   {
     "id": "king-street-bayswater",
@@ -276,7 +379,14 @@
     "lat": -37.842456,
     "lng": 145.269049,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 13,
+    "budget": {
+      "admin": 27300,
+      "status": "Adopted",
+      "period": "2025",
+      "pastYear": true
+    }
   },
   {
     "id": "lindsay-street-brighton",
@@ -285,7 +395,14 @@
     "lat": -37.908544,
     "lng": 144.99666,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 5,
+    "budget": {
+      "admin": 60000,
+      "status": "Adopted",
+      "period": "2025",
+      "pastYear": true
+    }
   },
   {
     "id": "may-park-avenue-ashwood",
@@ -294,7 +411,14 @@
     "lat": -37.866062,
     "lng": 145.101653,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3,
+    "budget": {
+      "admin": 6350,
+      "status": "Adopted",
+      "period": "Apr 2025 – Mar 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "moore-road-vermont",
@@ -303,7 +427,14 @@
     "lat": -37.838483,
     "lng": 145.197179,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 13,
+    "budget": {
+      "admin": 38000,
+      "status": "Adopted",
+      "period": "Jul 2025 – Jun 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "morton-street-clayton",
@@ -312,7 +443,8 @@
     "lat": -37.916184,
     "lng": 145.132211,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 6
   },
   {
     "id": "nepean-highway-chelsea",
@@ -321,7 +453,8 @@
     "lat": -38.049288,
     "lng": 145.12196,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 12
   },
   {
     "id": "permas-way-truganina",
@@ -330,7 +463,8 @@
     "lat": -37.809496,
     "lng": 144.720541,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 4
   },
   {
     "id": "quest-frankston-frankston",
@@ -339,7 +473,8 @@
     "lat": -38.144969,
     "lng": 145.125656,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 40
   },
   {
     "id": "saltbush-court-rowville",
@@ -348,7 +483,14 @@
     "lat": -37.924454,
     "lng": 145.243816,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 18,
+    "budget": {
+      "admin": 43210,
+      "status": "Proposed",
+      "period": "Oct 2024 – Sep 2025",
+      "pastYear": true
+    }
   },
   {
     "id": "spenser-street-st-kilda",
@@ -357,7 +499,14 @@
     "lat": -37.863969,
     "lng": 144.980871,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 8,
+    "budget": {
+      "admin": 21950,
+      "status": "Proposed",
+      "period": "Nov 2024 – Oct 2025",
+      "pastYear": true
+    }
   },
   {
     "id": "stud-road-rowville",
@@ -366,7 +515,8 @@
     "lat": -37.924274,
     "lng": 145.245854,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 18
   },
   {
     "id": "stud-road-scoresby",
@@ -375,7 +525,8 @@
     "lat": -37.902042,
     "lng": 145.217289,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 10
   },
   {
     "id": "studley-park-road-kew",
@@ -384,7 +535,16 @@
     "lat": -37.803656,
     "lng": 145.032132,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 30,
+    "budget": {
+      "admin": 60000,
+      "maint": 22000,
+      "total": 82000,
+      "status": "Adopted",
+      "period": "Jul 2025 – Jun 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "terrara-road-vermont",
@@ -393,7 +553,8 @@
     "lat": -37.837438,
     "lng": 145.199428,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 7
   },
   {
     "id": "white-road-wantirna-south",
@@ -402,7 +563,8 @@
     "lat": -37.8729,
     "lng": 145.221418,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 4
   },
   {
     "id": "ashburn-grove-ashburton",
@@ -411,7 +573,8 @@
     "lat": -37.861368,
     "lng": 145.081572,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 4
   },
   {
     "id": "david-street-dandenong",
@@ -420,7 +583,14 @@
     "lat": -37.989124,
     "lng": 145.210263,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 7,
+    "budget": {
+      "admin": 17780,
+      "status": "Adopted",
+      "period": "Jul 2025 – Jun 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "elizabeth-street-doncaster-east",
@@ -429,7 +599,8 @@
     "lat": -37.778583,
     "lng": 145.16517,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "eton-bundoora",
@@ -438,7 +609,14 @@
     "lat": -37.698294,
     "lng": 145.058475,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 49,
+    "budget": {
+      "admin": 82000,
+      "status": "Proposed",
+      "period": "Jul 2025 – Jun 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "eton-ii-bundoora",
@@ -447,7 +625,14 @@
     "lat": -37.698076,
     "lng": 145.060968,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 27,
+    "budget": {
+      "admin": 46700,
+      "status": "Proposed",
+      "period": "Apr 2025 – Mar 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "eucumbene-drive-ravenhall",
@@ -456,7 +641,8 @@
     "lat": -37.77485,
     "lng": 144.736898,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 53
   },
   {
     "id": "fairbairn-road-sunshine-west",
@@ -465,7 +651,14 @@
     "lat": -37.798846,
     "lng": 144.811653,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 35,
+    "budget": {
+      "admin": 129490.32,
+      "status": "Proposed",
+      "period": "Oct 2024 – Sep 2025",
+      "pastYear": true
+    }
   },
   {
     "id": "frankcom-street-blackburn",
@@ -474,7 +667,8 @@
     "lat": -37.820346,
     "lng": 145.149138,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 7
   },
   {
     "id": "gladstone-street-kew",
@@ -483,7 +677,8 @@
     "lat": -37.803002,
     "lng": 145.034401,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 9
   },
   {
     "id": "hall-road-carrum-downs",
@@ -492,7 +687,14 @@
     "lat": -38.099925,
     "lng": 145.178166,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 43,
+    "budget": {
+      "admin": 60410,
+      "status": "Adopted",
+      "period": "2025",
+      "pastYear": true
+    }
   },
   {
     "id": "huntingdale-road-mount-waverley",
@@ -501,7 +703,12 @@
     "lat": -37.874725,
     "lng": 145.129202,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 9,
+    "budget": {
+      "admin": 10254,
+      "status": "Proposed"
+    }
   },
   {
     "id": "japaddy-street-mordialloc",
@@ -510,7 +717,8 @@
     "lat": -38.005934,
     "lng": 145.086386,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 39
   },
   {
     "id": "jells-road-wheelers-hill",
@@ -519,7 +727,20 @@
     "lat": -37.911023,
     "lng": 145.189393,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "ocs": [
+      {
+        "oc": "OC2",
+        "lots": 14,
+        "budget": {
+          "admin": 44100,
+          "gst": "free",
+          "status": "Interim resolution",
+          "period": "Jul 2026 – Jun 2027",
+          "maintZero": true
+        }
+      }
+    ]
   },
   {
     "id": "lilydale-grove-hawthorn-east",
@@ -528,7 +749,14 @@
     "lat": -37.831088,
     "lng": 145.050828,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 91,
+    "budget": {
+      "admin": 376000,
+      "status": "Proposed",
+      "period": "Oct 2025 – Sep 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "maroondah-highway-lilydale",
@@ -537,7 +765,8 @@
     "lat": -37.756999,
     "lng": 145.345012,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 6
   },
   {
     "id": "merrilong-street-ringwood-east",
@@ -546,7 +775,8 @@
     "lat": -37.811224,
     "lng": 145.249459,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 4
   },
   {
     "id": "montclair-avenue-glen-waverley",
@@ -555,7 +785,39 @@
     "lat": -37.878614,
     "lng": 145.162867,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "ocs": [
+      {
+        "oc": "OC1",
+        "lots": 47,
+        "budget": {
+          "admin": 168050,
+          "status": "Adopted",
+          "period": "Nov 2025 – Oct 2026",
+          "pastYear": true
+        }
+      },
+      {
+        "oc": "OC2",
+        "lots": 41,
+        "budget": {
+          "admin": 36280,
+          "status": "Adopted",
+          "period": "Nov 2025 – Oct 2026",
+          "pastYear": true
+        }
+      },
+      {
+        "oc": "OC3",
+        "lots": 6,
+        "budget": {
+          "admin": 21100,
+          "status": "Proposed",
+          "period": "Nov 2025 – Oct 2026",
+          "pastYear": true
+        }
+      }
+    ]
   },
   {
     "id": "moore-street-moonee-ponds",
@@ -564,7 +826,15 @@
     "lat": -37.765332,
     "lng": 144.919075,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 29,
+    "budget": {
+      "admin": 117000,
+      "gst": "plus",
+      "status": "Proposed",
+      "period": "Jul 2026 – Jun 2027",
+      "maintZero": true
+    }
   },
   {
     "id": "philip-street-heathmont",
@@ -573,7 +843,8 @@
     "lat": -37.828461,
     "lng": 145.243691,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 3
   },
   {
     "id": "quest-dandenong-dandenong",
@@ -582,7 +853,16 @@
     "lat": -37.991003,
     "lng": 145.20945,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 31,
+    "budget": {
+      "admin": 66050,
+      "maint": 17500,
+      "total": 83550,
+      "gst": "plus",
+      "status": "Adopted",
+      "period": "Jul 2026 – Jun 2027"
+    }
   },
   {
     "id": "quest-mont-albert-mont-albert",
@@ -591,7 +871,8 @@
     "lat": -37.817364,
     "lng": 145.108481,
     "type": "apartment",
-    "storeys": 5
+    "storeys": 5,
+    "lots": 51
   },
   {
     "id": "stud-road-wantirna",
@@ -600,7 +881,30 @@
     "lat": -37.852002,
     "lng": 145.225117,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "ocs": [
+      {
+        "oc": "OC1",
+        "lots": 13,
+        "budget": {
+          "admin": 51300,
+          "gst": "plus",
+          "status": "Adopted",
+          "period": "2025",
+          "pastYear": true
+        }
+      },
+      {
+        "oc": "OC2",
+        "lots": 6,
+        "budget": {
+          "admin": 14265,
+          "status": "Adopted",
+          "period": "2025",
+          "pastYear": true
+        }
+      }
+    ]
   },
   {
     "id": "stud-road-scoresby-2",
@@ -609,7 +913,8 @@
     "lat": -37.90322,
     "lng": 145.219375,
     "type": "apartment",
-    "storeys": 3
+    "storeys": 3,
+    "lots": 12
   },
   {
     "id": "toinette-court-doncaster-east",
@@ -618,6 +923,13 @@
     "lat": -37.779126,
     "lng": 145.162766,
     "type": "townhouse",
-    "storeys": 2
+    "storeys": 2,
+    "lots": 7,
+    "budget": {
+      "admin": 36845,
+      "status": "Adopted",
+      "period": "Apr 2025 – Mar 2026",
+      "pastYear": true
+    }
   }
 ]
