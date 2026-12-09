@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Interactive 3D map of Melbourne owners-corporation buildings, shown as schematic models at suburb centre.">
+    <meta name="description" content="Interactive 3D map of Melbourne owners-corporation buildings, shown as approximate building models.">
     <title>Melbourne Owners Corporation Map — Wilber Cheng</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +23,7 @@
     <header class="top-bar">
       <div class="brand">
         <h1>Melbourne Owners Corporation Map</h1>
-        <p class="tagline">Schematic models at suburb centre</p>
+        <p class="tagline">Approximate building models</p>
         <p class="scale-note" id="scale-note">Building scale is indicative</p>
         <p class="as-at-note" id="lots-note">Lot counts as at 20 November 2026</p>
         <p class="as-at-note" id="budget-note">Budgets: current-year figures as at 9 December 2026; past years are marked.</p>
@@ -80,7 +80,7 @@
         <div id="map" role="application" aria-label="Three-dimensional map of Melbourne buildings"></div>
         <div class="legend" id="legend">
           <p class="legend-title">On the map</p>
-          <p class="legend-row"><span class="swatch swatch-dot"></span> Site, at suburb centre</p>
+          <p class="legend-row"><span class="swatch swatch-dot"></span> Building site</p>
           <p class="legend-row"><span class="swatch swatch-town"></span> Townhouse row</p>
           <p class="legend-row"><span class="swatch swatch-apt"></span> Apartment building</p>
           <p class="legend-note">Building scale is indicative</p>

@@ -3,10 +3,17 @@
     "id": "barlyn-road-mount-waverley",
     "name": "Barlyn Road",
     "suburb": "Mount Waverley",
-    "lat": -37.874682,
-    "lng": 145.1271,
+    "lat": -37.856883,
+    "lng": 145.119201,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": 83.0,
+    "footprint_w": 15.9,
+    "footprint_d": 8.8,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint",
     "lots": 3
   },
   {
@@ -15,148 +22,251 @@
     "suburb": "Clayton South",
     "lat": -37.93271,
     "lng": 145.123592,
+    "position_source": "Suburb centre (street address not geocoded)",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 5
   },
   {
     "id": "bessemer-street-springvale",
     "name": "Bessemer Street",
     "suburb": "Springvale",
-    "lat": -37.950229,
-    "lng": 145.154639,
+    "lat": -37.943409,
+    "lng": 145.153027,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 4
   },
   {
     "id": "birmingham-street-springvale",
     "name": "Birmingham Street",
     "suburb": "Springvale",
-    "lat": -37.948923,
-    "lng": 145.152748,
+    "lat": -37.943339,
+    "lng": 145.158725,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": 81.9,
+    "footprint_w": 10.3,
+    "footprint_d": 8.4,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint (match unconfirmed)",
     "lots": 3
   },
   {
     "id": "brougham-street-box-hill",
     "name": "Brougham Street",
     "suburb": "Box Hill",
-    "lat": -37.820565,
-    "lng": 145.125597,
+    "lat": -37.82158,
+    "lng": 145.115838,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": 84.4,
+    "footprint_w": 13.2,
+    "footprint_d": 11.3,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint (match unconfirmed)",
     "lots": 4
   },
   {
     "id": "canterbury-road-ringwood",
     "name": "Canterbury Road",
     "suburb": "Ringwood",
-    "lat": -37.816017,
-    "lng": 145.229917,
+    "lat": -37.832678,
+    "lng": 145.225865,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 4
   },
   {
     "id": "cranbourne-road-frankston",
     "name": "Cranbourne Road",
     "suburb": "Frankston",
-    "lat": -38.146534,
-    "lng": 145.127204,
+    "lat": -38.147632,
+    "lng": 145.140453,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -17.4,
+    "footprint_w": 20.1,
+    "footprint_d": 8.4,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint",
     "lots": 3
   },
   {
     "id": "dobson-street-ferntree-gully",
     "name": "Dobson Street",
     "suburb": "Ferntree Gully",
-    "lat": -37.881757,
-    "lng": 145.296052,
+    "lat": -37.883259,
+    "lng": 145.26427,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -90.0,
+    "footprint_w": 19.8,
+    "footprint_d": 11.1,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint",
     "lots": 3
   },
   {
     "id": "dudley-street-mitcham",
     "name": "Dudley Street",
     "suburb": "Mitcham",
-    "lat": -37.817162,
-    "lng": 145.192278,
+    "lat": -37.822886,
+    "lng": 145.204064,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 3
   },
   {
     "id": "dunkinson-street-narre-warren",
     "name": "Dunkinson Street",
     "suburb": "Narre Warren",
-    "lat": -38.028191,
-    "lng": 145.304043,
+    "lat": -38.029916,
+    "lng": 145.314556,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 3
   },
   {
     "id": "durward-avenue-glen-waverley",
     "name": "Durward Avenue",
     "suburb": "Glen Waverley",
-    "lat": -37.880586,
-    "lng": 145.163026,
+    "lat": -37.89112,
+    "lng": 145.151515,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -7.9,
+    "footprint_w": 22.8,
+    "footprint_d": 11.9,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint (match unconfirmed)",
     "lots": 3
   },
   {
     "id": "efron-street-nunawading",
     "name": "Efron Street",
     "suburb": "Nunawading",
-    "lat": -37.820189,
-    "lng": 145.174253,
+    "lat": -37.809763,
+    "lng": 145.181492,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 4
   },
   {
     "id": "salmon-street-port-melbourne",
     "name": "Salmon Street",
     "suburb": "Port Melbourne",
-    "lat": -37.833378,
-    "lng": 144.920957,
+    "lat": -37.830734,
+    "lng": 144.923383,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 2
   },
   {
     "id": "vasey-avenue-mount-waverley",
     "name": "Vasey Avenue",
     "suburb": "Mount Waverley",
-    "lat": -37.876321,
-    "lng": 145.128112,
+    "lat": -37.877827,
+    "lng": 145.142417,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -8.5,
+    "footprint_w": 50.5,
+    "footprint_d": 15.8,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint",
     "lots": 3
   },
   {
     "id": "wridgway-avenue-burwood",
     "name": "Wridgway Avenue",
     "suburb": "Burwood",
-    "lat": -37.851801,
-    "lng": 145.079726,
+    "lat": -37.853078,
+    "lng": 145.120319,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 3
   },
   {
     "id": "archibald-street-box-hill",
     "name": "Archibald Street",
     "suburb": "Box Hill",
-    "lat": -37.821899,
-    "lng": 145.125035,
+    "lat": -37.81657,
+    "lng": 145.121812,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
-    "storeys": 5,
+    "storeys": 8,
+    "storeys_source": "OSM building:levels; domain.com.au unit numbering (G to 7xx) agrees",
+    "storeys_verified": true,
+    "bearing": -8.4,
+    "footprint_w": 40.8,
+    "footprint_d": 22.1,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.1216009,
+        -37.8164451
+      ],
+      [
+        145.1220601,
+        -37.8164987
+      ],
+      [
+        145.1220234,
+        -37.816695
+      ],
+      [
+        145.1215642,
+        -37.8166415
+      ],
+      [
+        145.1216009,
+        -37.8164451
+      ]
+    ],
     "lots": 64,
     "budget": {
       "admin": 180000,
@@ -171,10 +281,14 @@
     "id": "balmoral-avenue-templestowe-lower",
     "name": "Balmoral Avenue",
     "suburb": "Templestowe Lower",
-    "lat": -37.764234,
-    "lng": 145.111628,
+    "lat": -37.772085,
+    "lng": 145.11102,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 3,
     "budget": {
       "admin": 6600,
@@ -187,10 +301,14 @@
     "id": "brice-avenue-mooroolbark",
     "name": "Brice Avenue",
     "suburb": "Mooroolbark",
-    "lat": -37.784696,
-    "lng": 145.313974,
+    "lat": -37.785977,
+    "lng": 145.316039,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 24,
     "budget": {
       "admin": 53600,
@@ -203,10 +321,14 @@
     "id": "bruce-street-box-hill",
     "name": "Bruce Street",
     "suburb": "Box Hill",
-    "lat": -37.822369,
-    "lng": 145.126535,
+    "lat": -37.816648,
+    "lng": 145.122483,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
-    "storeys": 5,
+    "storeys": 4,
+    "storeys_source": "realestate.com.au / domain.com.au listings (units numbered 1xx-4xx, 1xx at ground)",
+    "storeys_verified": true,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 47,
     "budget": {
       "admin": 95500,
@@ -219,10 +341,14 @@
     "id": "brunswick-road-mitcham",
     "name": "Brunswick Road",
     "suburb": "Mitcham",
-    "lat": -37.818943,
-    "lng": 145.193465,
+    "lat": -37.819234,
+    "lng": 145.205796,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 3,
     "budget": {
       "admin": 6100,
@@ -237,8 +363,12 @@
     "suburb": "Clayton South",
     "lat": -37.931269,
     "lng": 145.125432,
+    "position_source": "Suburb centre (street address not geocoded)",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 24,
     "budget": {
       "admin": 58200,
@@ -251,10 +381,14 @@
     "id": "deepdene-road-deepdene",
     "name": "Deepdene Road",
     "suburb": "Deepdene",
-    "lat": -37.812325,
-    "lng": 145.067191,
+    "lat": -37.812525,
+    "lng": 145.062516,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 5,
     "budget": {
       "admin": 26800,
@@ -268,10 +402,14 @@
     "id": "devon-drive-blackburn-north",
     "name": "Devon Drive",
     "suburb": "Blackburn North",
-    "lat": -37.805767,
-    "lng": 145.155126,
+    "lat": -37.808796,
+    "lng": 145.160408,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 3,
     "budget": {
       "admin": 4500,
@@ -284,10 +422,39 @@
     "id": "dohertys-road-laverton-north",
     "name": "Dohertys Road",
     "suburb": "Laverton North",
-    "lat": -37.830252,
-    "lng": 144.787764,
+    "lat": -37.830363,
+    "lng": 144.810933,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 5,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -6.2,
+    "footprint_w": 89.0,
+    "footprint_d": 22.7,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        144.811875,
+        -37.8306051
+      ],
+      [
+        144.8119027,
+        -37.8304026
+      ],
+      [
+        144.8108966,
+        -37.8303168
+      ],
+      [
+        144.810869,
+        -37.8305195
+      ],
+      [
+        144.811875,
+        -37.8306051
+      ]
+    ],
     "lots": 36,
     "budget": {
       "admin": 62500,
@@ -300,10 +467,14 @@
     "id": "foundation-boulevard-burwood-east",
     "name": "Foundation Boulevard",
     "suburb": "Burwood East",
-    "lat": -37.854294,
-    "lng": 145.150303,
+    "lat": -37.848401,
+    "lng": 145.134408,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
-    "storeys": 12,
+    "storeys": 6,
+    "storeys_source": "domain.com.au / Frasers Property: six-level apartment building on Foundation Boulevard (address match not confirmed)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "ocs": [
       {
         "oc": "OC1",
@@ -347,10 +518,14 @@
     "id": "grimshaw-street-greensborough",
     "name": "Grimshaw Street",
     "suburb": "Greensborough",
-    "lat": -37.704223,
-    "lng": 145.107177,
+    "lat": -37.704133,
+    "lng": 145.097168,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "ocs": [
       {
         "oc": "OC1",
@@ -376,10 +551,14 @@
     "id": "harcrest-boulevard-wantirna-south",
     "name": "Harcrest Boulevard",
     "suburb": "Wantirna South",
-    "lat": -37.874683,
-    "lng": 145.222088,
+    "lat": -37.881936,
+    "lng": 145.233529,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 7,
     "budget": {
       "admin": 208000,
@@ -392,10 +571,39 @@
     "id": "irving-avenue-box-hill",
     "name": "Irving Avenue",
     "suburb": "Box Hill",
-    "lat": -37.821233,
-    "lng": 145.127296,
+    "lat": -37.816003,
+    "lng": 145.121206,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 5,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": 81.7,
+    "footprint_w": 35.3,
+    "footprint_d": 15.0,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.1211509,
+        -37.8158362
+      ],
+      [
+        145.1213199,
+        -37.8158563
+      ],
+      [
+        145.1212596,
+        -37.8161678
+      ],
+      [
+        145.1210933,
+        -37.8161498
+      ],
+      [
+        145.1211509,
+        -37.8158362
+      ]
+    ],
     "lots": 40,
     "budget": {
       "admin": 143016.72,
@@ -406,10 +614,47 @@
     "id": "james-street-bayswater",
     "name": "James Street",
     "suburb": "Bayswater",
-    "lat": -37.841044,
-    "lng": 145.267359,
+    "lat": -37.840198,
+    "lng": 145.265275,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -61.2,
+    "footprint_w": 37.5,
+    "footprint_d": 27.3,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.2649384,
+        -37.8402108
+      ],
+      [
+        145.2652051,
+        -37.8400949
+      ],
+      [
+        145.2652539,
+        -37.8401635
+      ],
+      [
+        145.2653765,
+        -37.8403357
+      ],
+      [
+        145.2654141,
+        -37.8403886
+      ],
+      [
+        145.2651364,
+        -37.8404996
+      ],
+      [
+        145.2649384,
+        -37.8402108
+      ]
+    ],
     "lots": 18,
     "budget": {
       "admin": 30000,
@@ -423,10 +668,17 @@
     "id": "jamieson-avenue-rowville",
     "name": "Jamieson Avenue",
     "suburb": "Rowville",
-    "lat": -37.922912,
-    "lng": 145.244557,
+    "lat": -37.916599,
+    "lng": 145.252958,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -85.4,
+    "footprint_w": 12.3,
+    "footprint_d": 11.7,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint",
     "lots": 4,
     "budget": {
       "admin": 7757.5,
@@ -439,10 +691,14 @@
     "id": "king-street-bayswater",
     "name": "King Street",
     "suburb": "Bayswater",
-    "lat": -37.842456,
-    "lng": 145.269049,
+    "lat": -37.836653,
+    "lng": 145.263646,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 13,
     "budget": {
       "admin": 24700,
@@ -455,10 +711,14 @@
     "id": "lindsay-street-brighton",
     "name": "Lindsay Street",
     "suburb": "Brighton",
-    "lat": -37.908544,
-    "lng": 144.99666,
+    "lat": -37.911781,
+    "lng": 144.995399,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 5,
     "budget": {
       "admin": 60000,
@@ -473,10 +733,14 @@
     "id": "may-park-avenue-ashwood",
     "name": "May Park Avenue",
     "suburb": "Ashwood",
-    "lat": -37.866062,
-    "lng": 145.101653,
+    "lat": -37.866858,
+    "lng": 145.094335,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 3,
     "budget": {
       "admin": 6350,
@@ -489,10 +753,14 @@
     "id": "moore-road-vermont",
     "name": "Moore Road",
     "suburb": "Vermont",
-    "lat": -37.838483,
-    "lng": 145.197179,
+    "lat": -37.843456,
+    "lng": 145.205009,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 13,
     "budget": {
       "admin": 38000,
@@ -505,10 +773,14 @@
     "id": "morton-street-clayton",
     "name": "Morton Street",
     "suburb": "Clayton",
-    "lat": -37.916184,
-    "lng": 145.132211,
+    "lat": -37.917117,
+    "lng": 145.138414,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 6,
     "budget": {
       "admin": 12000,
@@ -521,10 +793,47 @@
     "id": "nepean-highway-chelsea",
     "name": "Nepean Highway",
     "suburb": "Chelsea",
-    "lat": -38.049288,
-    "lng": 145.12196,
+    "lat": -38.053744,
+    "lng": 145.116223,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": 20.4,
+    "footprint_w": 41.5,
+    "footprint_d": 31.0,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.1165081,
+        -38.0538125
+      ],
+      [
+        145.1164454,
+        -38.0536801
+      ],
+      [
+        145.1163843,
+        -38.0535517
+      ],
+      [
+        145.115942,
+        -38.0536828
+      ],
+      [
+        145.1159996,
+        -38.0538048
+      ],
+      [
+        145.1160648,
+        -38.0539426
+      ],
+      [
+        145.1165081,
+        -38.0538125
+      ]
+    ],
     "lots": 12,
     "budget": {
       "admin": 183648,
@@ -540,8 +849,12 @@
     "suburb": "Truganina",
     "lat": -37.809496,
     "lng": 144.720541,
+    "position_source": "Suburb centre (street address not geocoded)",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 4,
     "budget": {
       "admin": 230000,
@@ -552,10 +865,39 @@
     "id": "quest-frankston-frankston",
     "name": "Quest Frankston",
     "suburb": "Frankston",
-    "lat": -38.144969,
-    "lng": 145.125656,
+    "lat": -38.137343,
+    "lng": 145.124184,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 5,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -19.1,
+    "footprint_w": 50.8,
+    "footprint_d": 12.0,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.12415,
+        -38.137282
+      ],
+      [
+        145.1241051,
+        -38.1373838
+      ],
+      [
+        145.1246528,
+        -38.1375331
+      ],
+      [
+        145.1246977,
+        -38.1374313
+      ],
+      [
+        145.12415,
+        -38.137282
+      ]
+    ],
     "lots": 40,
     "budget": {
       "admin": 100000,
@@ -570,10 +912,14 @@
     "id": "saltbush-court-rowville",
     "name": "Saltbush Court",
     "suburb": "Rowville",
-    "lat": -37.924454,
-    "lng": 145.243816,
+    "lat": -37.926955,
+    "lng": 145.243554,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 18,
     "budget": {
       "admin": 45010,
@@ -586,10 +932,14 @@
     "id": "spenser-street-st-kilda",
     "name": "Spenser Street",
     "suburb": "St Kilda",
-    "lat": -37.863969,
-    "lng": 144.980871,
+    "lat": -37.871195,
+    "lng": 144.977559,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 8,
     "budget": {
       "admin": 21950,
@@ -603,10 +953,14 @@
     "id": "stud-road-rowville",
     "name": "Stud Road",
     "suburb": "Rowville",
-    "lat": -37.924274,
-    "lng": 145.245854,
+    "lat": -37.920119,
+    "lng": 145.234026,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 18,
     "budget": {
       "admin": 36000,
@@ -619,10 +973,17 @@
     "id": "stud-road-scoresby",
     "name": "Stud Road",
     "suburb": "Scoresby",
-    "lat": -37.902042,
-    "lng": 145.217289,
+    "lat": -37.888433,
+    "lng": 145.233317,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -0.8,
+    "footprint_w": 22.4,
+    "footprint_d": 12.4,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint (match unconfirmed)",
     "lots": 10,
     "budget": {
       "admin": 16355,
@@ -635,10 +996,43 @@
     "id": "studley-park-road-kew",
     "name": "Studley Park Road",
     "suburb": "Kew",
-    "lat": -37.803656,
-    "lng": 145.032132,
+    "lat": -37.807522,
+    "lng": 145.027979,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": 81.6,
+    "footprint_w": 25.6,
+    "footprint_d": 14.4,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.0280587,
+        -37.8075061
+      ],
+      [
+        145.0280296,
+        -37.8076627
+      ],
+      [
+        145.0280164,
+        -37.8077334
+      ],
+      [
+        145.0278544,
+        -37.8077146
+      ],
+      [
+        145.0278967,
+        -37.8074873
+      ],
+      [
+        145.0280587,
+        -37.8075061
+      ]
+    ],
     "lots": 30,
     "budget": {
       "admin": 60000,
@@ -653,10 +1047,14 @@
     "id": "terrara-road-vermont",
     "name": "Terrara Road",
     "suburb": "Vermont",
-    "lat": -37.837438,
-    "lng": 145.199428,
+    "lat": -37.842275,
+    "lng": 145.190265,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 7,
     "budget": {
       "admin": 8400,
@@ -669,10 +1067,17 @@
     "id": "white-road-wantirna-south",
     "name": "White Road",
     "suburb": "Wantirna South",
-    "lat": -37.8729,
-    "lng": 145.221418,
+    "lat": -37.87115,
+    "lng": 145.236666,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": 89.9,
+    "footprint_w": 22.6,
+    "footprint_d": 9.5,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint (match unconfirmed)",
     "lots": 4,
     "budget": {
       "admin": 6800,
@@ -685,20 +1090,31 @@
     "id": "ashburn-grove-ashburton",
     "name": "Ashburn Grove",
     "suburb": "Ashburton",
-    "lat": -37.861368,
-    "lng": 145.081572,
+    "lat": -37.869177,
+    "lng": 145.079887,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 4
   },
   {
     "id": "david-street-dandenong",
     "name": "David Street",
     "suburb": "Dandenong",
-    "lat": -37.989124,
-    "lng": 145.210263,
+    "lat": -37.977519,
+    "lng": 145.218041,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": 80.5,
+    "footprint_w": 36.1,
+    "footprint_d": 8.8,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint",
     "lots": 7,
     "budget": {
       "admin": 15490,
@@ -711,10 +1127,14 @@
     "id": "elizabeth-street-doncaster-east",
     "name": "Elizabeth Street",
     "suburb": "Doncaster East",
-    "lat": -37.778583,
-    "lng": 145.16517,
+    "lat": -37.788076,
+    "lng": 145.146707,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 3,
     "budget": {
       "admin": 6825,
@@ -729,8 +1149,12 @@
     "suburb": "Bundoora",
     "lat": -37.698294,
     "lng": 145.058475,
+    "position_source": "Suburb centre (street address not geocoded)",
     "type": "apartment",
     "storeys": 5,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 49,
     "budget": {
       "admin": 82000,
@@ -743,10 +1167,39 @@
     "id": "eton-ii-bundoora",
     "name": "Eton II",
     "suburb": "Bundoora",
-    "lat": -37.698076,
-    "lng": 145.060968,
+    "lat": -37.684235,
+    "lng": 145.074834,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
-    "storeys": 3,
+    "storeys": 2,
+    "storeys_source": "OSM building:levels",
+    "storeys_verified": true,
+    "bearing": 67.1,
+    "footprint_w": 26.6,
+    "footprint_d": 12.2,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.0748191,
+        -37.6841266
+      ],
+      [
+        145.0747019,
+        -37.6843466
+      ],
+      [
+        145.0748295,
+        -37.6843892
+      ],
+      [
+        145.0749467,
+        -37.6841691
+      ],
+      [
+        145.0748191,
+        -37.6841266
+      ]
+    ],
     "lots": 27,
     "budget": {
       "admin": 46700,
@@ -759,10 +1212,63 @@
     "id": "eucumbene-drive-ravenhall",
     "name": "Eucumbene Drive",
     "suburb": "Ravenhall",
-    "lat": -37.77485,
-    "lng": 144.736898,
+    "lat": -37.75993,
+    "lng": 144.74437,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 5,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": 85.4,
+    "footprint_w": 88.9,
+    "footprint_d": 55.0,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        144.7443708,
+        -37.7592918
+      ],
+      [
+        144.7442895,
+        -37.7600881
+      ],
+      [
+        144.7449124,
+        -37.7601242
+      ],
+      [
+        144.7449096,
+        -37.7600329
+      ],
+      [
+        144.7448795,
+        -37.7600324
+      ],
+      [
+        144.7448882,
+        -37.7599375
+      ],
+      [
+        144.7449249,
+        -37.7599416
+      ],
+      [
+        144.7449789,
+        -37.7593838
+      ],
+      [
+        144.7446519,
+        -37.7593629
+      ],
+      [
+        144.7446573,
+        -37.7593101
+      ],
+      [
+        144.7443708,
+        -37.7592918
+      ]
+    ],
     "lots": 53,
     "budget": {
       "admin": 226600,
@@ -777,10 +1283,39 @@
     "id": "fairbairn-road-sunshine-west",
     "name": "Fairbairn Road",
     "suburb": "Sunshine West",
-    "lat": -37.798846,
-    "lng": 144.811653,
+    "lat": -37.805313,
+    "lng": 144.818303,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 5,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -4.9,
+    "footprint_w": 172.3,
+    "footprint_d": 44.8,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        144.8184054,
+        -37.8053471
+      ],
+      [
+        144.8184488,
+        -37.8049465
+      ],
+      [
+        144.8164971,
+        -37.8048141
+      ],
+      [
+        144.8164536,
+        -37.8052149
+      ],
+      [
+        144.8184054,
+        -37.8053471
+      ]
+    ],
     "lots": 35,
     "budget": {
       "admin": 135000,
@@ -793,20 +1328,53 @@
     "id": "frankcom-street-blackburn",
     "name": "Frankcom Street",
     "suburb": "Blackburn",
-    "lat": -37.820346,
-    "lng": 145.149138,
+    "lat": -37.819191,
+    "lng": 145.144214,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 7
   },
   {
     "id": "gladstone-street-kew",
     "name": "Gladstone Street",
     "suburb": "Kew",
-    "lat": -37.803002,
-    "lng": 145.034401,
+    "lat": -37.802198,
+    "lng": 145.040449,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -8.8,
+    "footprint_w": 38.9,
+    "footprint_d": 7.1,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.0405202,
+        -37.8021655
+      ],
+      [
+        145.0405078,
+        -37.8022289
+      ],
+      [
+        145.0400712,
+        -37.8021753
+      ],
+      [
+        145.0400837,
+        -37.802112
+      ],
+      [
+        145.0405202,
+        -37.8021655
+      ]
+    ],
     "lots": 9,
     "budget": {
       "admin": 25000,
@@ -821,10 +1389,14 @@
     "id": "hall-road-carrum-downs",
     "name": "Hall Road",
     "suburb": "Carrum Downs",
-    "lat": -38.099925,
-    "lng": 145.178166,
+    "lat": -38.100567,
+    "lng": 145.182844,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 5,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 43,
     "budget": {
       "admin": 60410,
@@ -837,8 +1409,12 @@
     "suburb": "Mount Waverley",
     "lat": -37.874725,
     "lng": 145.129202,
+    "position_source": "Suburb centre (street address not geocoded)",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 9,
     "budget": {
       "admin": 10254,
@@ -849,10 +1425,39 @@
     "id": "japaddy-street-mordialloc",
     "name": "Japaddy Street",
     "suburb": "Mordialloc",
-    "lat": -38.005934,
-    "lng": 145.086386,
+    "lat": -37.989508,
+    "lng": 145.103013,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 5,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -8.2,
+    "footprint_w": 49.0,
+    "footprint_d": 48.0,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.1027119,
+        -37.9891881
+      ],
+      [
+        145.1032644,
+        -37.9892505
+      ],
+      [
+        145.1031869,
+        -37.9896774
+      ],
+      [
+        145.1026343,
+        -37.989615
+      ],
+      [
+        145.1027119,
+        -37.9891881
+      ]
+    ],
     "lots": 39,
     "budget": {
       "admin": 110000,
@@ -867,10 +1472,14 @@
     "id": "jells-road-wheelers-hill",
     "name": "Jells Road",
     "suburb": "Wheelers Hill",
-    "lat": -37.911023,
-    "lng": 145.189393,
+    "lat": -37.916108,
+    "lng": 145.186433,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "ocs": [
       {
         "oc": "OC2",
@@ -888,10 +1497,39 @@
     "id": "lilydale-grove-hawthorn-east",
     "name": "Lilydale Grove",
     "suburb": "Hawthorn East",
-    "lat": -37.831088,
-    "lng": 145.050828,
+    "lat": -37.822919,
+    "lng": 145.046887,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 5,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": 80.6,
+    "footprint_w": 51.1,
+    "footprint_d": 21.8,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.0467871,
+        -37.8228611
+      ],
+      [
+        145.0466922,
+        -37.8233137
+      ],
+      [
+        145.0469371,
+        -37.8233457
+      ],
+      [
+        145.0470322,
+        -37.8228932
+      ],
+      [
+        145.0467871,
+        -37.8228611
+      ]
+    ],
     "lots": 91,
     "budget": {
       "admin": 388000,
@@ -906,10 +1544,17 @@
     "id": "maroondah-highway-lilydale",
     "name": "Maroondah Highway",
     "suburb": "Lilydale",
-    "lat": -37.756999,
-    "lng": 145.345012,
+    "lat": -37.757529,
+    "lng": 145.340323,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -40.7,
+    "footprint_w": 13.1,
+    "footprint_d": 11.5,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint (match unconfirmed)",
     "lots": 6,
     "budget": {
       "admin": 9075,
@@ -922,10 +1567,14 @@
     "id": "merrilong-street-ringwood-east",
     "name": "Merrilong Street",
     "suburb": "Ringwood East",
-    "lat": -37.811224,
-    "lng": 145.249459,
+    "lat": -37.816409,
+    "lng": 145.250772,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 4,
     "budget": {
       "admin": 5964,
@@ -938,10 +1587,14 @@
     "id": "montclair-avenue-glen-waverley",
     "name": "Montclair Avenue",
     "suburb": "Glen Waverley",
-    "lat": -37.878614,
-    "lng": 145.162867,
+    "lat": -37.880955,
+    "lng": 145.162841,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 5,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "ocs": [
       {
         "oc": "OC1",
@@ -982,10 +1635,39 @@
     "id": "moore-street-moonee-ponds",
     "name": "Moore Street",
     "suburb": "Moonee Ponds",
-    "lat": -37.765332,
-    "lng": 144.919075,
+    "lat": -37.767501,
+    "lng": 144.91997,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -7.6,
+    "footprint_w": 35.6,
+    "footprint_d": 14.7,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        144.9198834,
+        -37.7675588
+      ],
+      [
+        144.919852,
+        -37.7674227
+      ],
+      [
+        144.9202531,
+        -37.7674652
+      ],
+      [
+        144.9202309,
+        -37.7675957
+      ],
+      [
+        144.9198834,
+        -37.7675588
+      ]
+    ],
     "lots": 29,
     "budget": {
       "admin": 133800,
@@ -998,10 +1680,14 @@
     "id": "philip-street-heathmont",
     "name": "Philip Street",
     "suburb": "Heathmont",
-    "lat": -37.828461,
-    "lng": 145.243691,
+    "lat": -37.827668,
+    "lng": 145.229387,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 3,
     "budget": {
       "admin": 5152,
@@ -1014,10 +1700,55 @@
     "id": "quest-dandenong-dandenong",
     "name": "Quest Dandenong",
     "suburb": "Dandenong",
-    "lat": -37.991003,
-    "lng": 145.20945,
+    "lat": -37.978252,
+    "lng": 145.207984,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
-    "storeys": 5,
+    "storeys": 2,
+    "storeys_source": "OSM building:levels",
+    "storeys_verified": true,
+    "bearing": 40.8,
+    "footprint_w": 45.8,
+    "footprint_d": 33.6,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.20791,
+        -37.9780057
+      ],
+      [
+        145.2081574,
+        -37.9782316
+      ],
+      [
+        145.207762,
+        -37.9785007
+      ],
+      [
+        145.2075118,
+        -37.9782723
+      ],
+      [
+        145.207643,
+        -37.978183
+      ],
+      [
+        145.2077709,
+        -37.9782997
+      ],
+      [
+        145.2079119,
+        -37.9782038
+      ],
+      [
+        145.2077868,
+        -37.9780895
+      ],
+      [
+        145.20791,
+        -37.9780057
+      ]
+    ],
     "lots": 31,
     "budget": {
       "admin": 66050,
@@ -1032,10 +1763,14 @@
     "id": "quest-mont-albert-mont-albert",
     "name": "Quest Mont Albert",
     "suburb": "Mont Albert",
-    "lat": -37.817364,
-    "lng": 145.108481,
+    "lat": -37.81587,
+    "lng": 145.1074,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 5,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 51,
     "budget": {
       "admin": 97000,
@@ -1050,10 +1785,43 @@
     "id": "stud-road-wantirna",
     "name": "Stud Road",
     "suburb": "Wantirna",
-    "lat": -37.852002,
-    "lng": 145.225117,
+    "lat": -37.86089,
+    "lng": 145.240085,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -22.3,
+    "footprint_w": 27.8,
+    "footprint_d": 10.4,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.2399658,
+        -37.8607937
+      ],
+      [
+        145.2400109,
+        -37.8607071
+      ],
+      [
+        145.240295,
+        -37.860799
+      ],
+      [
+        145.2403033,
+        -37.8608018
+      ],
+      [
+        145.2402583,
+        -37.8608884
+      ],
+      [
+        145.2399658,
+        -37.8607937
+      ]
+    ],
     "ocs": [
       {
         "oc": "OC1",
@@ -1081,20 +1849,69 @@
     "id": "stud-road-scoresby-2",
     "name": "Stud Road",
     "suburb": "Scoresby",
-    "lat": -37.90322,
-    "lng": 145.219375,
+    "lat": -37.896527,
+    "lng": 145.233461,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "apartment",
     "storeys": 3,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "bearing": -0.8,
+    "footprint_w": 25.0,
+    "footprint_d": 12.6,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        145.2333201,
+        -37.8964514
+      ],
+      [
+        145.2333182,
+        -37.8965648
+      ],
+      [
+        145.2336022,
+        -37.8965677
+      ],
+      [
+        145.2336039,
+        -37.8964657
+      ],
+      [
+        145.2335067,
+        -37.8964647
+      ],
+      [
+        145.2335063,
+        -37.8964892
+      ],
+      [
+        145.2334243,
+        -37.8964883
+      ],
+      [
+        145.2334249,
+        -37.8964525
+      ],
+      [
+        145.2333201,
+        -37.8964514
+      ]
+    ],
     "lots": 12
   },
   {
     "id": "toinette-court-doncaster-east",
     "name": "Toinette Court",
     "suburb": "Doncaster East",
-    "lat": -37.779126,
-    "lng": 145.162766,
+    "lat": -37.784806,
+    "lng": 145.15748,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
     "type": "townhouse",
     "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified)",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
     "lots": 7,
     "budget": {
       "admin": 33845,

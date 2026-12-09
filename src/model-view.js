@@ -92,11 +92,20 @@ function pitchedRoof(width, depth, rise, color) {
   );
 }
 
-function createApartment(storeys) {
+function sizeFrom(building, fallbackW, fallbackD) {
+  const w = Number(building && building.footprint_w) || fallbackW;
+  const d = Number(building && building.footprint_d) || fallbackD;
+  return [Math.max(6, Math.min(w, 120)), Math.max(5, Math.min(d, 80))];
+}
+
+function createApartment(storeys, building) {
   const group = new THREE.Group();
   const levels = Math.max(1, storeys);
-  const width = 15 + Math.min(levels, 12) * 0.25;
-  const depth = 12 + Math.min(levels, 12) * 0.15;
+  const [width, depth] = sizeFrom(
+    building,
+    15 + Math.min(levels, 12) * 0.25,
+    12 + Math.min(levels, 12) * 0.15
+  );
   const height = levels * STOREY;
   const front = createFacadeTexture(levels, { cols: 4, kind: "apartment" });
   const side = createFacadeTexture(levels, { cols: 3, kind: "apartment" });
@@ -145,11 +154,13 @@ function createApartment(storeys) {
 function createTownhouse(building) {
   const group = new THREE.Group();
   const hash = hashString(building.name + "|" + building.suburb);
-  const units = 3 + (hash % 4);
-  const storeys = Math.max(2, Number(building.storeys) || 2);
-  const unitWidth = 6.4;
-  const unitDepth = 10.2;
+  const lots = Number(building.lots);
+  const units = Number.isFinite(lots) && lots >= 2 ? Math.min(8, Math.round(lots)) : 3 + (hash % 4);
+  const storeys = Math.max(1, Number(building.storeys) || 2);
   const gap = 0.22;
+  const [rowLength, rowDepth] = sizeFrom(building, units * 6.6, 10.2);
+  const unitWidth = Math.max(4.5, (rowLength - (units - 1) * gap) / units);
+  const unitDepth = Math.max(7, Math.min(rowDepth, 16));
   const wallPairs = [
     ["#c45c26", "#e2b089"],
     ["#a63d16", "#d19a74"],
@@ -352,7 +363,7 @@ export function showBuildingModel(building, container) {
   const isTownhouse = building.type === "townhouse";
   const model = isTownhouse
     ? createTownhouse(building)
-    : createApartment(Number(building.storeys) || 3);
+    : createApartment(Number(building.storeys) || 3, building);
   texturesInUse = model.textures || [];
   const root = new THREE.Group();
   root.add(createGround(model.width, model.depth));

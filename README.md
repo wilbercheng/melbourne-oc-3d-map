@@ -1,6 +1,6 @@
 # Melbourne Owners Corporation Map
 
-Interactive 3D map of Melbourne owners-corporation buildings, drawn as schematic models at suburb centre. Click a site on the map or in the list to open a small model you can turn, zoom and drag.
+Interactive 3D map of Melbourne owners-corporation buildings, drawn as approximate models at each building's position. Click a site on the map or in the list to open a small model you can turn, zoom and drag.
 
 ## Why
 
@@ -78,11 +78,13 @@ To refresh the file from a CSV with columns `name`, `suburb`, `type` and `storey
 python3 tools/geocode.py path/to/buildings.csv data/buildings.json
 ```
 
-Each point is placed at the suburb centre, with a short deterministic offset so two sites in the same suburb do not sit on top of each other. Apartment models use `height = storeys × 3.2 m` with alternating floor bands, windows and a roof. Townhouses are drawn as a short row of attached two-storey units. These shapes are schematic, and the storey heights are illustrative estimates, not surveyed. They are not real building footprints.
+Each point is placed at the building's street address, geocoded with OpenStreetMap Nominatim. Where no street address could be matched, the point stays at the suburb centre; `position_source` says which. Where an OpenStreetMap building footprint matches, the model uses its size and long-axis orientation (`bearing`, `footprint_w`, `footprint_d`), and apartment buildings are extruded from the footprint outline itself. Storey counts come from OpenStreetMap `building:levels` or public property listings where available (`storeys_source`); the rest are estimates from building type and lot count and are marked `storeys_verified: false`. Apartment models use `height = storeys × 3.2 m` with floor bands, windows and a roof. Townhouses are drawn as a row of attached units along the footprint. Shapes are approximate.
 
 ## Data privacy
 
-Locations are suburb-level only. Lot counts (as at 20 November 2026) and current-year budget figures as at 9 December 2026 are shown, with past years marked. The project does not include street numbers, plan or title numbers, owner names, manager names, or photographs.
+Points are at building level. Street numbers were used only to find each position and are not stored in this repository. Lot counts (as at 20 November 2026) and current-year budget figures as at 9 December 2026 are shown, with past years marked. The project does not include street numbers, plan or title numbers, owner names, manager names, or photographs.
+
+Building footprints © OpenStreetMap contributors, available under the Open Database Licence.
 
 ## Project structure
 

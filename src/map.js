@@ -24,7 +24,9 @@ const map = new maplibregl.Map({
   maxPitch: 75,
   minZoom: 9,
   maxZoom: 18,
-  attributionControl: true,
+  attributionControl: {
+    customAttribution: "Building footprints © OpenStreetMap contributors",
+  },
 });
 
 map.addControl(
@@ -116,12 +118,28 @@ function sharedProps(building) {
   };
 }
 
+function footprintSize(building, fallbackW, fallbackD) {
+  const w = Number(building.footprint_w) || fallbackW;
+  const d = Number(building.footprint_d) || fallbackD;
+  return [Math.max(6, Math.min(w, 120)), Math.max(5, Math.min(d, 80))];
+}
+
+function buildingYaw(building, fallback) {
+  return Number.isFinite(Number(building.bearing)) ? Number(building.bearing) : fallback;
+}
+
 function apartmentFeatures(building) {
-  const yaw = hashString(building.name) % 90;
-  const storeys = building.storeys;
-  const width = 18 + Math.min(storeys, 24) * 0.35;
-  const depth = 15 + Math.min(storeys, 24) * 0.25;
-  const ring = rectangleRing(building.lat, building.lng, width, depth, yaw, 0);
+  const storeys = Math.max(1, Number(building.storeys) || 3);
+  const yaw = buildingYaw(building, hashString(building.name) % 90);
+  const [width, depth] = footprintSize(
+    building,
+    18 + Math.min(storeys, 24) * 0.35,
+    15 + Math.min(storeys, 24) * 0.25
+  );
+  const outline = Array.isArray(building.footprint) && building.footprint.length >= 4
+    ? building.footprint
+    : null;
+  const ring = outline || rectangleRing(building.lat, building.lng, width, depth, yaw, 0);
   const features = [];
   for (let floor = 0; floor < storeys; floor += 1) {
     features.push(
@@ -144,19 +162,28 @@ function apartmentFeatures(building) {
         height: storeys * STOREY_M + 1.2,
         color: ROOF,
       },
-      rectangleRing(building.lat, building.lng, width, depth, yaw, 1.2)
+      outline || rectangleRing(building.lat, building.lng, width, depth, yaw, 1.2)
     )
   );
   return features;
 }
 
+function townhouseUnits(building, hash) {
+  const lots = Number(building.lots);
+  if (Number.isFinite(lots) && lots >= 2) {
+    return Math.min(8, Math.round(lots));
+  }
+  return 3 + (hash % 4);
+}
+
 function townhouseFeatures(building) {
   const hash = hashString(building.name + "|" + building.suburb);
-  const units = 3 + (hash % 4);
-  const yaw = (hash % 180) - 90;
-  const unitWidth = 7.2;
-  const unitDepth = 11.5;
+  const units = townhouseUnits(building, hash);
+  const yaw = buildingYaw(building, (hash % 180) - 90);
   const gap = 0.9;
+  const [rowLength, rowDepth] = footprintSize(building, units * 8.1, 11.5);
+  const unitWidth = Math.max(4.5, (rowLength - (units - 1) * gap) / units);
+  const unitDepth = Math.max(7, Math.min(rowDepth, 16));
   const baseHeight = Math.max(2, building.storeys) * STOREY_M;
   const totalWidth = units * unitWidth + (units - 1) * gap;
   const rad = (yaw * Math.PI) / 180;
@@ -356,6 +383,7 @@ function fillModelFacts(building) {
     return;
   }
   list.replaceChildren();
+  addFact(list, building.storeys_verified ? "Storeys" : "Storeys (unverified)", storeysText(building));
   const groups = Array.isArray(building.ocs) ? building.ocs : null;
   if (groups && groups.length) {
     const lotLine = groups
@@ -386,6 +414,14 @@ function fillModelFacts(building) {
   }
   addFact(list, "Lots", building.lots != null ? String(building.lots) : "—");
   addFact(list, "Annual budget", formatBudget(building.budget));
+}
+
+function storeysText(building) {
+  if (!building.storeys) {
+    return "—";
+  }
+  const source = building.storeys_source ? " · " + building.storeys_source : "";
+  return String(building.storeys) + source;
 }
 
 function fillStats(list) {
