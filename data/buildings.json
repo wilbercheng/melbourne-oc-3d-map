@@ -20,9 +20,9 @@
     "id": "barossa-walk-clayton-south",
     "name": "Barossa Walk",
     "suburb": "Clayton South",
-    "lat": -37.93271,
-    "lng": 145.123592,
-    "position_source": "Suburb centre (street address not geocoded)",
+    "lat": -37.9315,
+    "lng": 145.12482,
+    "position_source": "Street only (no street number available); centre of the street's addresses in OpenStreetMap",
     "type": "townhouse",
     "storeys": 2,
     "storeys_source": "Estimate from building type and lot count (unverified)",
@@ -361,9 +361,9 @@
     "id": "celeste-walk-clayton-south",
     "name": "Celeste Walk",
     "suburb": "Clayton South",
-    "lat": -37.931269,
-    "lng": 145.125432,
-    "position_source": "Suburb centre (street address not geocoded)",
+    "lat": -37.931235,
+    "lng": 145.1268,
+    "position_source": "Street only (no street number available); centre of the street's addresses in OpenStreetMap",
     "type": "apartment",
     "storeys": 3,
     "storeys_source": "Estimate from building type and lot count (unverified)",
@@ -847,9 +847,9 @@
     "id": "permas-way-truganina",
     "name": "Permas Way",
     "suburb": "Truganina",
-    "lat": -37.809496,
-    "lng": 144.720541,
-    "position_source": "Suburb centre (street address not geocoded)",
+    "lat": -37.81865,
+    "lng": 144.74659,
+    "position_source": "Nearest matching street address in OpenStreetMap (exact number not mapped, or suburb differs)",
     "type": "townhouse",
     "storeys": 2,
     "storeys_source": "Estimate from building type and lot count (unverified)",
@@ -1147,9 +1147,9 @@
     "id": "eton-bundoora",
     "name": "Eton",
     "suburb": "Bundoora",
-    "lat": -37.698294,
-    "lng": 145.058475,
-    "position_source": "Suburb centre (street address not geocoded)",
+    "lat": -37.68417,
+    "lng": 145.07527,
+    "position_source": "Nearest matching street address in OpenStreetMap (exact number not mapped, or suburb differs)",
     "type": "apartment",
     "storeys": 5,
     "storeys_source": "Estimate from building type and lot count (unverified)",
@@ -1407,14 +1407,17 @@
     "id": "huntingdale-road-mount-waverley",
     "name": "Huntingdale Road",
     "suburb": "Mount Waverley",
-    "lat": -37.874725,
-    "lng": 145.129202,
-    "position_source": "Suburb centre (street address not geocoded)",
+    "lat": -37.86133,
+    "lng": 145.113155,
+    "position_source": "Nearest matching street address in OpenStreetMap (exact number not mapped, or suburb differs)",
     "type": "apartment",
     "storeys": 3,
     "storeys_source": "Estimate from building type and lot count (unverified)",
     "storeys_verified": false,
-    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
+    "bearing": -7.6,
+    "footprint_w": 18.7,
+    "footprint_d": 13.4,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint (match unconfirmed)",
     "lots": 9,
     "budget": {
       "admin": 10254,
@@ -1919,5 +1922,133 @@
       "status": "Interim resolution",
       "period": "Apr 2026 – Mar 2027"
     }
+  },
+  {
+    "id": "lower-plenty-road-viewbank",
+    "name": "Lower Plenty Road",
+    "suburb": "Viewbank",
+    "lat": -37.73021,
+    "lng": 145.09095,
+    "position_source": "Nearest matching street address in OpenStreetMap (exact number not mapped, or suburb differs)",
+    "type": "townhouse",
+    "storeys": 2,
+    "storeys_source": "Townly project page: two floor levels including ground",
+    "storeys_verified": true,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
+    "lots": 4
+  },
+  {
+    "id": "mackenzie-street-melbourne",
+    "name": "Mackenzie Street",
+    "suburb": "Melbourne",
+    "lat": -37.80763,
+    "lng": 144.96694,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
+    "type": "apartment",
+    "storeys": 31,
+    "storeys_source": "Multiplex project page and apartments.com.au: 31-level residential tower",
+    "storeys_verified": true,
+    "bearing": -69.9,
+    "footprint_w": 48.3,
+    "footprint_d": 33.9,
+    "footprint_source": "OpenStreetMap building footprint",
+    "footprint": [
+      [
+        144.9666781,
+        -37.8076415
+      ],
+      [
+        144.9668663,
+        -37.8080477
+      ],
+      [
+        144.9669539,
+        -37.8080225
+      ],
+      [
+        144.9670593,
+        -37.8079926
+      ],
+      [
+        144.9670783,
+        -37.8079874
+      ],
+      [
+        144.9672281,
+        -37.8079436
+      ],
+      [
+        144.967133,
+        -37.8077407
+      ],
+      [
+        144.967039,
+        -37.8075371
+      ],
+      [
+        144.9666781,
+        -37.8076415
+      ]
+    ],
+    "lots": 390
+  },
+  {
+    "id": "renshaw-street-doncaster-east",
+    "name": "Renshaw Street",
+    "suburb": "Doncaster East",
+    "lat": -37.79391,
+    "lng": 145.14396,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
+    "type": "townhouse",
+    "storeys": 2,
+    "storeys_source": "Estimate from building type and lot count (unverified); block of three townhouses, storeys not stated in listings",
+    "storeys_verified": false,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
+    "lots": 3
+  },
+  {
+    "id": "robertswood-close-doncaster-east",
+    "name": "Robertswood Close",
+    "suburb": "Doncaster East",
+    "lat": -37.76915,
+    "lng": 145.16667,
+    "position_source": "Street only (no street number available); centre of the street's addresses in OpenStreetMap",
+    "type": "townhouse",
+    "storeys": 2,
+    "storeys_source": "Homely / Ray White listings for houses on the close: double storey",
+    "storeys_verified": true,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
+    "lots": 14
+  },
+  {
+    "id": "snell-grove-oak-park",
+    "name": "Snell Grove",
+    "suburb": "Oak Park",
+    "lat": -37.7176,
+    "lng": 144.92429,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
+    "type": "townhouse",
+    "storeys": 3,
+    "storeys_source": "Townly project page and rental listing: seven three-level townhouses",
+    "storeys_verified": true,
+    "footprint_source": "Schematic shape (no matching OpenStreetMap footprint)",
+    "lots": 7
+  },
+  {
+    "id": "thames-street-box-hill",
+    "name": "Thames Street",
+    "suburb": "Box Hill",
+    "lat": -37.81369,
+    "lng": 145.12359,
+    "position_source": "Street address, geocoded with OpenStreetMap Nominatim",
+    "type": "townhouse",
+    "storeys": 3,
+    "storeys_source": "OSM building:levels; Harcourts and Domain listings: three-level townhouses",
+    "storeys_verified": true,
+    "bearing": 82.0,
+    "footprint_w": 44.8,
+    "footprint_d": 12.8,
+    "footprint_source": "Size and orientation from nearby OpenStreetMap footprint",
+    "lots": 8
   }
 ]

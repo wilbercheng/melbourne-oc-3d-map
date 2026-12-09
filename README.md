@@ -8,7 +8,7 @@ A compact view of a property portfolio: where the sites sit across greater Melbo
 
 Building types and heights are illustrative estimates, not surveyed measurements. The page states this as: **Building scale is indicative**.
 
-Lot counts as at 20 November 2026. Budgets: current-year figures as at 9 December 2026; past years are marked.
+Lot counts as at 7 December 2026. Budgets: current-year figures as at 9 December 2026; past years are marked.
 
 ## Live demo
 
@@ -19,14 +19,14 @@ Lot counts as at 20 November 2026. Budgets: current-year figures as at 9 Decembe
 - [MapLibre GL JS](https://maplibre.org/) for the map, camera and city 3D extrusion
 - [OpenFreeMap](https://openfreemap.org/) Liberty tiles, including the city's 3D buildings, with no API key
 - [three.js](https://threejs.org/) for the interactive building model in the detail panel
-- OpenStreetMap Nominatim for suburb-centre coordinates (used only when preparing the data file)
+- OpenStreetMap Nominatim for street-address coordinates (used only when preparing the data file)
 - A static page: HTML, CSS and JavaScript, plus a small Python helper
 
 All front-end libraries are loaded from a public CDN. There is no paid API and no API key.
 
 ## Screenshots
 
-A view of all 69 sites across greater Melbourne, with the searchable list and header totals:
+A view of all 75 sites across greater Melbourne, with the searchable list and header totals:
 
 ![Map of Melbourne with owners-corporation sites and the building list](docs/map-3d.png)
 
@@ -68,9 +68,9 @@ Right-drag or Ctrl-drag the map to rotate, and use the pitch control to tilt. Th
 
 ## Building data
 
-The live data file is [`data/buildings.json`](data/buildings.json). Each record has `id`, `name`, `suburb`, `type` (`townhouse` or `apartment`), `storeys`, `lat` and `lng`. Lot counts are included, as at 20 November 2026. Where a site has more than one owners corporation, `ocs` lists each one. An optional `budget` records only the latest amount found, its status (Adopted, Proposed, or Interim resolution), and its budget year. Past years are marked. Amounts are not estimated; if no verified figure was found, the panel shows a dash.
+The live data file is [`data/buildings.json`](data/buildings.json). Each record has `id`, `name`, `suburb`, `type` (`townhouse` or `apartment`), `storeys`, `lat` and `lng`. Lot counts are included, as at 7 December 2026. Where a site has more than one owners corporation, `ocs` lists each one. An optional `budget` records only the latest amount found, its status (Adopted, Proposed, or Interim resolution), and its budget year. Past years are marked. Amounts are not estimated; if no verified figure was found, the panel shows a dash.
 
-The current list has 69 buildings across 49 Melbourne suburbs: 36 townhouses and 33 apartment buildings, and 1,345 lots (using the first owners corporation where a site has more than one). Types and storey heights are illustrative estimates, not surveyed measurements. The map labels this as "Building scale is indicative". Lot counts as at 20 November 2026. Budgets: current-year figures as at 9 December 2026; past years are marked.
+The current list has 75 buildings (81 owners corporations) across 52 Melbourne suburbs: 41 townhouses and 34 apartment buildings, and 1,771 lots (using the first owners corporation where a site has more than one; 2,056 lots across all owners corporations). Types and storey heights are illustrative estimates, not surveyed measurements. The map labels this as "Building scale is indicative". Lot counts as at 7 December 2026. Budgets: current-year figures as at 9 December 2026; past years are marked.
 
 To refresh the file from a CSV with columns `name`, `suburb`, `type` and `storeys`:
 
@@ -78,11 +78,11 @@ To refresh the file from a CSV with columns `name`, `suburb`, `type` and `storey
 python3 tools/geocode.py path/to/buildings.csv data/buildings.json
 ```
 
-Each point is placed at the building's street address, geocoded with OpenStreetMap Nominatim. Where no street address could be matched, the point stays at the suburb centre; `position_source` says which. Where an OpenStreetMap building footprint matches, the model uses its size and long-axis orientation (`bearing`, `footprint_w`, `footprint_d`), and apartment buildings are extruded from the footprint outline itself. Storey counts come from OpenStreetMap `building:levels` or public property listings where available (`storeys_source`); the rest are estimates from building type and lot count and are marked `storeys_verified: false`. Apartment models use `height = storeys × 3.2 m` with floor bands, windows and a roof. Townhouses are drawn as a row of attached units along the footprint. Shapes are approximate.
+Each point is placed at the building's street address, geocoded with OpenStreetMap Nominatim. Where only the street, or a nearby numbered address, could be matched, `position_source` says so. Where an OpenStreetMap building footprint matches, the model uses its size and long-axis orientation (`bearing`, `footprint_w`, `footprint_d`), and apartment buildings are extruded from the footprint outline itself. Storey counts come from OpenStreetMap `building:levels` or public property listings where available (`storeys_source`); the rest are estimates from building type and lot count and are marked `storeys_verified: false`. Apartment models use `height = storeys × 3.2 m` with floor bands, windows and a roof. Townhouses are drawn as a row of attached units along the footprint. Shapes are approximate.
 
 ## Data privacy
 
-Points are at building level. Street numbers were used only to find each position and are not stored in this repository. Lot counts (as at 20 November 2026) and current-year budget figures as at 9 December 2026 are shown, with past years marked. The project does not include street numbers, plan or title numbers, owner names, manager names, or photographs.
+Points are at building level. Street numbers were used only to find each position and are not stored in this repository. Lot counts (as at 7 December 2026) and current-year budget figures as at 9 December 2026 are shown, with past years marked. The project does not include street numbers, plan or title numbers, owner names, manager names, or photographs.
 
 Building footprints © OpenStreetMap contributors, available under the Open Database Licence.
 
