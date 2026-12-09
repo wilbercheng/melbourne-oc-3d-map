@@ -8,7 +8,7 @@ A compact view of a property portfolio: where the sites sit across greater Melbo
 
 Building types and heights are illustrative estimates, not surveyed measurements. The page states this as: **Building scale is indicative**.
 
-Lot counts as at 20 November 2026. Budgets: latest figure found as at 4 December 2026; past years are marked.
+Lot counts as at 20 November 2026. Budgets: current-year figures as at 9 December 2026; past years are marked.
 
 ## Live demo
 
@@ -70,7 +70,7 @@ Right-drag or Ctrl-drag the map to rotate, and use the pitch control to tilt. Th
 
 The live data file is [`data/buildings.json`](data/buildings.json). Each record has `id`, `name`, `suburb`, `type` (`townhouse` or `apartment`), `storeys`, `lat` and `lng`. Lot counts are included, as at 20 November 2026. Where a site has more than one owners corporation, `ocs` lists each one. An optional `budget` records only the latest amount found, its status (Adopted, Proposed, or Interim resolution), and its budget year. Past years are marked. Amounts are not estimated; if no verified figure was found, the panel shows a dash.
 
-The current list has 69 buildings across 49 Melbourne suburbs: 36 townhouses and 33 apartment buildings, and 1,345 lots (using the first owners corporation where a site has more than one). Types and storey heights are illustrative estimates, not surveyed measurements. The map labels this as "Building scale is indicative". Lot counts as at 20 November 2026. Budgets: latest figure found as at 4 December 2026; past years are marked.
+The current list has 69 buildings across 49 Melbourne suburbs: 36 townhouses and 33 apartment buildings, and 1,345 lots (using the first owners corporation where a site has more than one). Types and storey heights are illustrative estimates, not surveyed measurements. The map labels this as "Building scale is indicative". Lot counts as at 20 November 2026. Budgets: current-year figures as at 9 December 2026; past years are marked.
 
 To refresh the file from a CSV with columns `name`, `suburb`, `type` and `storeys`:
 
@@ -82,7 +82,7 @@ Each point is placed at the suburb centre, with a short deterministic offset so 
 
 ## Data privacy
 
-Locations are suburb-level only. Lot counts (as at 20 November 2026) and the latest budget figure found as at 4 December 2026 are shown, with past years marked. The project does not include street numbers, plan or title numbers, owner names, manager names, or photographs.
+Locations are suburb-level only. Lot counts (as at 20 November 2026) and current-year budget figures as at 9 December 2026 are shown, with past years marked. The project does not include street numbers, plan or title numbers, owner names, manager names, or photographs.
 
 ## Project structure
 

@@ -159,12 +159,12 @@
     "storeys": 5,
     "lots": 64,
     "budget": {
-      "admin": 190000,
-      "maint": 52451,
-      "total": 242451,
-      "status": "Adopted",
-      "period": "Apr 2025 – Mar 2026",
-      "pastYear": true
+      "admin": 180000,
+      "maint": 54024,
+      "total": 234024,
+      "gst": "plus",
+      "status": "Interim resolution",
+      "period": "Apr 2026 – Mar 2027"
     }
   },
   {
@@ -178,9 +178,9 @@
     "lots": 3,
     "budget": {
       "admin": 6600,
-      "status": "Adopted",
-      "period": "Jul 2025 – Jun 2026",
-      "pastYear": true
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jul 2026 – Jun 2027"
     }
   },
   {
@@ -191,7 +191,13 @@
     "lng": 145.313974,
     "type": "apartment",
     "storeys": 3,
-    "lots": 24
+    "lots": 24,
+    "budget": {
+      "admin": 53600,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jan 2026 – Dec 2026"
+    }
   },
   {
     "id": "bruce-street-box-hill",
@@ -205,9 +211,8 @@
     "budget": {
       "admin": 95500,
       "gst": "plus",
-      "status": "Adopted",
-      "period": "2025",
-      "pastYear": true
+      "status": "Interim resolution",
+      "period": "Jan 2026 – Dec 2026"
     }
   },
   {
@@ -218,7 +223,13 @@
     "lng": 145.193465,
     "type": "townhouse",
     "storeys": 2,
-    "lots": 3
+    "lots": 3,
+    "budget": {
+      "admin": 6100,
+      "gst": "free",
+      "status": "Adopted",
+      "period": "Jul 2026 – Jun 2027"
+    }
   },
   {
     "id": "celeste-walk-clayton-south",
@@ -228,7 +239,13 @@
     "lng": 145.125432,
     "type": "apartment",
     "storeys": 3,
-    "lots": 24
+    "lots": 24,
+    "budget": {
+      "admin": 58200,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jul 2026 – Jun 2027"
+    }
   },
   {
     "id": "deepdene-road-deepdene",
@@ -238,7 +255,14 @@
     "lng": 145.067191,
     "type": "townhouse",
     "storeys": 2,
-    "lots": 5
+    "lots": 5,
+    "budget": {
+      "admin": 26800,
+      "gst": "free",
+      "status": "Adopted",
+      "period": "Jan 2026 – Dec 2026",
+      "maintZero": true
+    }
   },
   {
     "id": "devon-drive-blackburn-north",
@@ -251,9 +275,9 @@
     "lots": 3,
     "budget": {
       "admin": 4500,
-      "status": "Adopted",
-      "period": "Jul 2025 – Jun 2026",
-      "pastYear": true
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jul 2026 – Jun 2027"
     }
   },
   {
@@ -267,7 +291,7 @@
     "lots": 36,
     "budget": {
       "admin": 62500,
-      "status": "Adopted",
+      "status": "Interim resolution",
       "period": "from 1 Mar 2026",
       "noMaintFund": true
     }
@@ -283,15 +307,39 @@
     "ocs": [
       {
         "oc": "OC1",
-        "lots": 227
+        "lots": 227,
+        "budget": {
+          "admin": 568975,
+          "maint": 138196.36,
+          "total": 707171.36,
+          "gst": "plus",
+          "status": "Interim resolution",
+          "period": "Jul 2026 – Jun 2027"
+        }
       },
       {
         "oc": "OC2",
-        "lots": 133
+        "lots": 133,
+        "budget": {
+          "admin": 48000,
+          "maint": 62599.1,
+          "total": 110599.1,
+          "gst": "plus",
+          "status": "Interim resolution",
+          "period": "Jul 2026 – Jun 2027"
+        }
       },
       {
         "oc": "OC3",
-        "lots": 94
+        "lots": 94,
+        "budget": {
+          "admin": 40000,
+          "maint": 52008.18,
+          "total": 92008.18,
+          "gst": "plus",
+          "status": "Interim resolution",
+          "period": "Jul 2026 – Jun 2027"
+        }
       }
     ]
   },
@@ -306,11 +354,21 @@
     "ocs": [
       {
         "oc": "OC1",
-        "lots": 6
+        "lots": 6,
+        "budget": {
+          "admin": 6621,
+          "gst": "free",
+          "status": "Interim resolution",
+          "period": "Apr 2026 – Mar 2027"
+        }
       },
       {
         "oc": "OC2",
-        "lots": 5
+        "lots": 5,
+        "budget": {
+          "admin": 7680,
+          "period": "Apr 2026 – Mar 2027"
+        }
       }
     ]
   },
@@ -324,10 +382,10 @@
     "storeys": 2,
     "lots": 7,
     "budget": {
-      "admin": 190000,
-      "status": "Proposed",
-      "period": "Jul 2025 – Jun 2026",
-      "pastYear": true
+      "admin": 208000,
+      "gst": "plus",
+      "status": "Adopted",
+      "period": "Jul 2026 – Jun 2027"
     }
   },
   {
@@ -338,7 +396,11 @@
     "lng": 145.127296,
     "type": "apartment",
     "storeys": 5,
-    "lots": 40
+    "lots": 40,
+    "budget": {
+      "admin": 143016.72,
+      "period": "Oct 2026 – Sep 2027"
+    }
   },
   {
     "id": "james-street-bayswater",
@@ -351,7 +413,8 @@
     "lots": 18,
     "budget": {
       "admin": 30000,
-      "status": "Proposed",
+      "gst": "free",
+      "status": "Interim resolution",
       "period": "Dec 2025 – Nov 2026",
       "pastYear": true
     }
@@ -382,10 +445,10 @@
     "storeys": 3,
     "lots": 13,
     "budget": {
-      "admin": 27300,
-      "status": "Adopted",
-      "period": "2025",
-      "pastYear": true
+      "admin": 24700,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jan 2026 – Dec 2026"
     }
   },
   {
@@ -399,9 +462,11 @@
     "lots": 5,
     "budget": {
       "admin": 60000,
-      "status": "Adopted",
-      "period": "2025",
-      "pastYear": true
+      "maint": 25000,
+      "total": 85000,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jan 2026 – Dec 2026"
     }
   },
   {
@@ -415,9 +480,9 @@
     "lots": 3,
     "budget": {
       "admin": 6350,
-      "status": "Adopted",
-      "period": "Apr 2025 – Mar 2026",
-      "pastYear": true
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Apr 2026 – Mar 2027"
     }
   },
   {
@@ -431,9 +496,9 @@
     "lots": 13,
     "budget": {
       "admin": 38000,
-      "status": "Adopted",
-      "period": "Jul 2025 – Jun 2026",
-      "pastYear": true
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jul 2026 – Jun 2027"
     }
   },
   {
@@ -444,7 +509,13 @@
     "lng": 145.132211,
     "type": "townhouse",
     "storeys": 2,
-    "lots": 6
+    "lots": 6,
+    "budget": {
+      "admin": 12000,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jan 2026 – Dec 2026"
+    }
   },
   {
     "id": "nepean-highway-chelsea",
@@ -454,7 +525,14 @@
     "lng": 145.12196,
     "type": "apartment",
     "storeys": 3,
-    "lots": 12
+    "lots": 12,
+    "budget": {
+      "admin": 183648,
+      "gst": "plus",
+      "status": "Adopted",
+      "period": "Dec 2025 – Nov 2026",
+      "pastYear": true
+    }
   },
   {
     "id": "permas-way-truganina",
@@ -464,7 +542,11 @@
     "lng": 144.720541,
     "type": "townhouse",
     "storeys": 2,
-    "lots": 4
+    "lots": 4,
+    "budget": {
+      "admin": 230000,
+      "period": "Jul 2026 – Jun 2027"
+    }
   },
   {
     "id": "quest-frankston-frankston",
@@ -474,7 +556,15 @@
     "lng": 145.125656,
     "type": "apartment",
     "storeys": 5,
-    "lots": 40
+    "lots": 40,
+    "budget": {
+      "admin": 100000,
+      "maint": 40000,
+      "total": 140000,
+      "gst": "plus",
+      "status": "Interim resolution",
+      "period": "Jan 2026 – Dec 2026"
+    }
   },
   {
     "id": "saltbush-court-rowville",
@@ -486,10 +576,10 @@
     "storeys": 3,
     "lots": 18,
     "budget": {
-      "admin": 43210,
-      "status": "Proposed",
-      "period": "Oct 2024 – Sep 2025",
-      "pastYear": true
+      "admin": 45010,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Oct 2026 – Sep 2027"
     }
   },
   {
@@ -503,8 +593,9 @@
     "lots": 8,
     "budget": {
       "admin": 21950,
-      "status": "Proposed",
-      "period": "Nov 2024 – Oct 2025",
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Nov 2025 – Oct 2026",
       "pastYear": true
     }
   },
@@ -516,7 +607,13 @@
     "lng": 145.245854,
     "type": "apartment",
     "storeys": 3,
-    "lots": 18
+    "lots": 18,
+    "budget": {
+      "admin": 36000,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jan 2026 – Dec 2026"
+    }
   },
   {
     "id": "stud-road-scoresby",
@@ -526,7 +623,13 @@
     "lng": 145.217289,
     "type": "apartment",
     "storeys": 3,
-    "lots": 10
+    "lots": 10,
+    "budget": {
+      "admin": 16355,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Oct 2026 – Sep 2027"
+    }
   },
   {
     "id": "studley-park-road-kew",
@@ -541,9 +644,9 @@
       "admin": 60000,
       "maint": 22000,
       "total": 82000,
-      "status": "Adopted",
-      "period": "Jul 2025 – Jun 2026",
-      "pastYear": true
+      "gst": "plus",
+      "status": "Interim resolution",
+      "period": "Jul 2026 – Jun 2027"
     }
   },
   {
@@ -554,7 +657,13 @@
     "lng": 145.199428,
     "type": "townhouse",
     "storeys": 2,
-    "lots": 7
+    "lots": 7,
+    "budget": {
+      "admin": 8400,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Apr 2026 – Mar 2027"
+    }
   },
   {
     "id": "white-road-wantirna-south",
@@ -564,7 +673,13 @@
     "lng": 145.221418,
     "type": "townhouse",
     "storeys": 2,
-    "lots": 4
+    "lots": 4,
+    "budget": {
+      "admin": 6800,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Apr 2026 – Mar 2027"
+    }
   },
   {
     "id": "ashburn-grove-ashburton",
@@ -586,10 +701,10 @@
     "storeys": 2,
     "lots": 7,
     "budget": {
-      "admin": 17780,
-      "status": "Adopted",
-      "period": "Jul 2025 – Jun 2026",
-      "pastYear": true
+      "admin": 15490,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jul 2026 – Jun 2027"
     }
   },
   {
@@ -600,7 +715,13 @@
     "lng": 145.16517,
     "type": "townhouse",
     "storeys": 2,
-    "lots": 3
+    "lots": 3,
+    "budget": {
+      "admin": 6825,
+      "gst": "free",
+      "status": "Adopted",
+      "period": "Jul 2026 – Jun 2027"
+    }
   },
   {
     "id": "eton-bundoora",
@@ -613,9 +734,9 @@
     "lots": 49,
     "budget": {
       "admin": 82000,
-      "status": "Proposed",
-      "period": "Jul 2025 – Jun 2026",
-      "pastYear": true
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jul 2026 – Jun 2027"
     }
   },
   {
@@ -629,9 +750,9 @@
     "lots": 27,
     "budget": {
       "admin": 46700,
-      "status": "Proposed",
-      "period": "Apr 2025 – Mar 2026",
-      "pastYear": true
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Apr 2026 – Mar 2027"
     }
   },
   {
@@ -642,7 +763,15 @@
     "lng": 144.736898,
     "type": "apartment",
     "storeys": 5,
-    "lots": 53
+    "lots": 53,
+    "budget": {
+      "admin": 226600,
+      "maint": 28962.57,
+      "total": 255562.57,
+      "gst": "plus",
+      "status": "Interim resolution",
+      "period": "Jul 2026 – Jun 2027"
+    }
   },
   {
     "id": "fairbairn-road-sunshine-west",
@@ -654,10 +783,10 @@
     "storeys": 5,
     "lots": 35,
     "budget": {
-      "admin": 129490.32,
-      "status": "Proposed",
-      "period": "Oct 2024 – Sep 2025",
-      "pastYear": true
+      "admin": 135000,
+      "gst": "plus",
+      "status": "Interim resolution",
+      "period": "Oct 2026 – Sep 2027"
     }
   },
   {
@@ -678,7 +807,15 @@
     "lng": 145.034401,
     "type": "apartment",
     "storeys": 3,
-    "lots": 9
+    "lots": 9,
+    "budget": {
+      "admin": 25000,
+      "maint": 5000,
+      "total": 30000,
+      "gst": "free",
+      "status": "Adopted",
+      "period": "Jul 2026 – Jun 2027"
+    }
   },
   {
     "id": "hall-road-carrum-downs",
@@ -691,9 +828,7 @@
     "lots": 43,
     "budget": {
       "admin": 60410,
-      "status": "Adopted",
-      "period": "2025",
-      "pastYear": true
+      "period": "Jan 2026 – Dec 2026"
     }
   },
   {
@@ -718,7 +853,15 @@
     "lng": 145.086386,
     "type": "apartment",
     "storeys": 5,
-    "lots": 39
+    "lots": 39,
+    "budget": {
+      "admin": 110000,
+      "maint": 5000,
+      "total": 115000,
+      "gst": "plus",
+      "status": "Interim resolution",
+      "period": "Jul 2026 – Jun 2027"
+    }
   },
   {
     "id": "jells-road-wheelers-hill",
@@ -736,8 +879,7 @@
           "admin": 44100,
           "gst": "free",
           "status": "Interim resolution",
-          "period": "Jul 2026 – Jun 2027",
-          "maintZero": true
+          "period": "Jul 2026 – Jun 2027"
         }
       }
     ]
@@ -752,10 +894,12 @@
     "storeys": 5,
     "lots": 91,
     "budget": {
-      "admin": 376000,
-      "status": "Proposed",
-      "period": "Oct 2025 – Sep 2026",
-      "pastYear": true
+      "admin": 388000,
+      "maint": 54636.35,
+      "total": 442636.35,
+      "gst": "plus",
+      "status": "Interim resolution",
+      "period": "Oct 2026 – Sep 2027"
     }
   },
   {
@@ -766,7 +910,13 @@
     "lng": 145.345012,
     "type": "townhouse",
     "storeys": 2,
-    "lots": 6
+    "lots": 6,
+    "budget": {
+      "admin": 9075,
+      "gst": "free",
+      "status": "Adopted",
+      "period": "Apr 2026 – Mar 2027"
+    }
   },
   {
     "id": "merrilong-street-ringwood-east",
@@ -776,7 +926,13 @@
     "lng": 145.249459,
     "type": "townhouse",
     "storeys": 2,
-    "lots": 4
+    "lots": 4,
+    "budget": {
+      "admin": 5964,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Jul 2026 – Jun 2027"
+    }
   },
   {
     "id": "montclair-avenue-glen-waverley",
@@ -792,7 +948,8 @@
         "lots": 47,
         "budget": {
           "admin": 168050,
-          "status": "Adopted",
+          "gst": "plus",
+          "status": "Interim resolution",
           "period": "Nov 2025 – Oct 2026",
           "pastYear": true
         }
@@ -802,7 +959,8 @@
         "lots": 41,
         "budget": {
           "admin": 36280,
-          "status": "Adopted",
+          "gst": "free",
+          "status": "Interim resolution",
           "period": "Nov 2025 – Oct 2026",
           "pastYear": true
         }
@@ -811,8 +969,9 @@
         "oc": "OC3",
         "lots": 6,
         "budget": {
-          "admin": 21100,
-          "status": "Proposed",
+          "admin": 19800,
+          "gst": "plus",
+          "status": "Adopted",
           "period": "Nov 2025 – Oct 2026",
           "pastYear": true
         }
@@ -829,11 +988,10 @@
     "storeys": 3,
     "lots": 29,
     "budget": {
-      "admin": 117000,
+      "admin": 133800,
       "gst": "plus",
-      "status": "Proposed",
-      "period": "Jul 2026 – Jun 2027",
-      "maintZero": true
+      "status": "Interim resolution",
+      "period": "Jul 2026 – Jun 2027"
     }
   },
   {
@@ -844,7 +1002,13 @@
     "lng": 145.243691,
     "type": "townhouse",
     "storeys": 2,
-    "lots": 3
+    "lots": 3,
+    "budget": {
+      "admin": 5152,
+      "gst": "free",
+      "status": "Adopted",
+      "period": "Feb 2026 – Jan 2027"
+    }
   },
   {
     "id": "quest-dandenong-dandenong",
@@ -860,7 +1024,7 @@
       "maint": 17500,
       "total": 83550,
       "gst": "plus",
-      "status": "Adopted",
+      "status": "Interim resolution",
       "period": "Jul 2026 – Jun 2027"
     }
   },
@@ -872,7 +1036,15 @@
     "lng": 145.108481,
     "type": "apartment",
     "storeys": 5,
-    "lots": 51
+    "lots": 51,
+    "budget": {
+      "admin": 97000,
+      "maint": 50000,
+      "total": 147000,
+      "gst": "plus",
+      "status": "Interim resolution",
+      "period": "Oct 2026 – Sep 2027"
+    }
   },
   {
     "id": "stud-road-wantirna",
@@ -890,8 +1062,7 @@
           "admin": 51300,
           "gst": "plus",
           "status": "Adopted",
-          "period": "2025",
-          "pastYear": true
+          "period": "Jan 2026 – Dec 2026"
         }
       },
       {
@@ -899,9 +1070,9 @@
         "lots": 6,
         "budget": {
           "admin": 14265,
+          "gst": "free",
           "status": "Adopted",
-          "period": "2025",
-          "pastYear": true
+          "period": "Jan 2026 – Dec 2026"
         }
       }
     ]
@@ -926,10 +1097,10 @@
     "storeys": 2,
     "lots": 7,
     "budget": {
-      "admin": 36845,
-      "status": "Adopted",
-      "period": "Apr 2025 – Mar 2026",
-      "pastYear": true
+      "admin": 33845,
+      "gst": "free",
+      "status": "Interim resolution",
+      "period": "Apr 2026 – Mar 2027"
     }
   }
 ]
