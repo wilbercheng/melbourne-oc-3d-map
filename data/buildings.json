@@ -444,7 +444,7 @@
   {
     "id": "dohertys-road-laverton-north",
     "name": "Dohertys Road",
-    "address": "1-25 Dohertys Road",
+    "address": "1-25 Dohertys Road / Jimmy Place",
     "suburb": "Laverton North",
     "lat": -37.830363,
     "lng": 144.810933,
@@ -1194,7 +1194,7 @@
   {
     "id": "eton-bundoora",
     "name": "Eton",
-    "address": "80B Enterprise Drive",
+    "address": "Eton, 80B Enterprise Drive",
     "suburb": "Bundoora",
     "lat": -37.68417,
     "lng": 145.07527,
