@@ -2,6 +2,7 @@
   {
     "id": "barlyn-road-mount-waverley",
     "name": "Barlyn Road",
+    "address": "61 Barlyn Road",
     "suburb": "Mount Waverley",
     "lat": -37.856883,
     "lng": 145.119201,
@@ -19,6 +20,7 @@
   {
     "id": "barossa-walk-clayton-south",
     "name": "Barossa Walk",
+    "address": "Barossa Walk",
     "suburb": "Clayton South",
     "lat": -37.9315,
     "lng": 145.12482,
@@ -33,6 +35,7 @@
   {
     "id": "bessemer-street-springvale",
     "name": "Bessemer Street",
+    "address": "9 Bessemer Street",
     "suburb": "Springvale",
     "lat": -37.943409,
     "lng": 145.153027,
@@ -47,6 +50,7 @@
   {
     "id": "birmingham-street-springvale",
     "name": "Birmingham Street",
+    "address": "84 Birmingham Street",
     "suburb": "Springvale",
     "lat": -37.943339,
     "lng": 145.158725,
@@ -64,6 +68,7 @@
   {
     "id": "brougham-street-box-hill",
     "name": "Brougham Street",
+    "address": "35 Brougham Street",
     "suburb": "Box Hill",
     "lat": -37.82158,
     "lng": 145.115838,
@@ -81,6 +86,7 @@
   {
     "id": "canterbury-road-ringwood",
     "name": "Canterbury Road",
+    "address": "342 Canterbury Road",
     "suburb": "Ringwood",
     "lat": -37.832678,
     "lng": 145.225865,
@@ -95,6 +101,7 @@
   {
     "id": "cranbourne-road-frankston",
     "name": "Cranbourne Road",
+    "address": "119 Cranbourne Road",
     "suburb": "Frankston",
     "lat": -38.147632,
     "lng": 145.140453,
@@ -112,6 +119,7 @@
   {
     "id": "dobson-street-ferntree-gully",
     "name": "Dobson Street",
+    "address": "47 Dobson Street",
     "suburb": "Ferntree Gully",
     "lat": -37.883259,
     "lng": 145.26427,
@@ -129,6 +137,7 @@
   {
     "id": "dudley-street-mitcham",
     "name": "Dudley Street",
+    "address": "19 Dudley Street",
     "suburb": "Mitcham",
     "lat": -37.822886,
     "lng": 145.204064,
@@ -143,6 +152,7 @@
   {
     "id": "dunkinson-street-narre-warren",
     "name": "Dunkinson Street",
+    "address": "18 Dunkinson Street",
     "suburb": "Narre Warren",
     "lat": -38.029916,
     "lng": 145.314556,
@@ -157,6 +167,7 @@
   {
     "id": "durward-avenue-glen-waverley",
     "name": "Durward Avenue",
+    "address": "30 Durward Avenue",
     "suburb": "Glen Waverley",
     "lat": -37.89112,
     "lng": 145.151515,
@@ -174,6 +185,7 @@
   {
     "id": "efron-street-nunawading",
     "name": "Efron Street",
+    "address": "38 Efron Street",
     "suburb": "Nunawading",
     "lat": -37.809763,
     "lng": 145.181492,
@@ -188,6 +200,7 @@
   {
     "id": "salmon-street-port-melbourne",
     "name": "Salmon Street",
+    "address": "85 Salmon Street",
     "suburb": "Port Melbourne",
     "lat": -37.830734,
     "lng": 144.923383,
@@ -202,6 +215,7 @@
   {
     "id": "vasey-avenue-mount-waverley",
     "name": "Vasey Avenue",
+    "address": "5 Vasey Avenue",
     "suburb": "Mount Waverley",
     "lat": -37.877827,
     "lng": 145.142417,
@@ -219,6 +233,7 @@
   {
     "id": "wridgway-avenue-burwood",
     "name": "Wridgway Avenue",
+    "address": "24 Wridgway Avenue",
     "suburb": "Burwood",
     "lat": -37.853078,
     "lng": 145.120319,
@@ -233,6 +248,7 @@
   {
     "id": "archibald-street-box-hill",
     "name": "Archibald Street",
+    "address": "2 Archibald Street",
     "suburb": "Box Hill",
     "lat": -37.81657,
     "lng": 145.121812,
@@ -280,6 +296,7 @@
   {
     "id": "balmoral-avenue-templestowe-lower",
     "name": "Balmoral Avenue",
+    "address": "11 Balmoral Avenue",
     "suburb": "Templestowe Lower",
     "lat": -37.772085,
     "lng": 145.11102,
@@ -300,6 +317,7 @@
   {
     "id": "brice-avenue-mooroolbark",
     "name": "Brice Avenue",
+    "address": "86-90 Brice Avenue",
     "suburb": "Mooroolbark",
     "lat": -37.785977,
     "lng": 145.316039,
@@ -320,6 +338,7 @@
   {
     "id": "bruce-street-box-hill",
     "name": "Bruce Street",
+    "address": "8 Bruce Street",
     "suburb": "Box Hill",
     "lat": -37.816648,
     "lng": 145.122483,
@@ -340,6 +359,7 @@
   {
     "id": "brunswick-road-mitcham",
     "name": "Brunswick Road",
+    "address": "108 Brunswick Road",
     "suburb": "Mitcham",
     "lat": -37.819234,
     "lng": 145.205796,
@@ -360,6 +380,7 @@
   {
     "id": "celeste-walk-clayton-south",
     "name": "Celeste Walk",
+    "address": "Celeste Walk",
     "suburb": "Clayton South",
     "lat": -37.931235,
     "lng": 145.1268,
@@ -380,6 +401,7 @@
   {
     "id": "deepdene-road-deepdene",
     "name": "Deepdene Road",
+    "address": "44 Deepdene Road",
     "suburb": "Deepdene",
     "lat": -37.812525,
     "lng": 145.062516,
@@ -401,6 +423,7 @@
   {
     "id": "devon-drive-blackburn-north",
     "name": "Devon Drive",
+    "address": "19 Devon Drive",
     "suburb": "Blackburn North",
     "lat": -37.808796,
     "lng": 145.160408,
@@ -421,6 +444,7 @@
   {
     "id": "dohertys-road-laverton-north",
     "name": "Dohertys Road",
+    "address": "1-25 Dohertys Road",
     "suburb": "Laverton North",
     "lat": -37.830363,
     "lng": 144.810933,
@@ -466,6 +490,7 @@
   {
     "id": "foundation-boulevard-burwood-east",
     "name": "Foundation Boulevard",
+    "address": "26-28 Foundation Boulevard",
     "suburb": "Burwood East",
     "lat": -37.848401,
     "lng": 145.134408,
@@ -517,6 +542,7 @@
   {
     "id": "grimshaw-street-greensborough",
     "name": "Grimshaw Street",
+    "address": "161 Grimshaw Street",
     "suburb": "Greensborough",
     "lat": -37.704133,
     "lng": 145.097168,
@@ -550,6 +576,7 @@
   {
     "id": "harcrest-boulevard-wantirna-south",
     "name": "Harcrest Boulevard",
+    "address": "5 Harcrest Boulevard",
     "suburb": "Wantirna South",
     "lat": -37.881936,
     "lng": 145.233529,
@@ -570,6 +597,7 @@
   {
     "id": "irving-avenue-box-hill",
     "name": "Irving Avenue",
+    "address": "19 Irving Avenue",
     "suburb": "Box Hill",
     "lat": -37.816003,
     "lng": 145.121206,
@@ -613,6 +641,7 @@
   {
     "id": "james-street-bayswater",
     "name": "James Street",
+    "address": "3 James Street",
     "suburb": "Bayswater",
     "lat": -37.840198,
     "lng": 145.265275,
@@ -667,6 +696,7 @@
   {
     "id": "jamieson-avenue-rowville",
     "name": "Jamieson Avenue",
+    "address": "15-17 Jamieson Avenue",
     "suburb": "Rowville",
     "lat": -37.916599,
     "lng": 145.252958,
@@ -690,6 +720,7 @@
   {
     "id": "king-street-bayswater",
     "name": "King Street",
+    "address": "King Street",
     "suburb": "Bayswater",
     "lat": -37.836653,
     "lng": 145.263646,
@@ -710,6 +741,7 @@
   {
     "id": "lindsay-street-brighton",
     "name": "Lindsay Street",
+    "address": "6 Lindsay Street",
     "suburb": "Brighton",
     "lat": -37.911781,
     "lng": 144.995399,
@@ -732,6 +764,7 @@
   {
     "id": "may-park-avenue-ashwood",
     "name": "May Park Avenue",
+    "address": "9 May Park Avenue",
     "suburb": "Ashwood",
     "lat": -37.866858,
     "lng": 145.094335,
@@ -752,6 +785,7 @@
   {
     "id": "moore-road-vermont",
     "name": "Moore Road",
+    "address": "13-17 Moore Road",
     "suburb": "Vermont",
     "lat": -37.843456,
     "lng": 145.205009,
@@ -772,6 +806,7 @@
   {
     "id": "morton-street-clayton",
     "name": "Morton Street",
+    "address": "29-31 Morton Street",
     "suburb": "Clayton",
     "lat": -37.917117,
     "lng": 145.138414,
@@ -792,6 +827,7 @@
   {
     "id": "nepean-highway-chelsea",
     "name": "Nepean Highway",
+    "address": "426-431 Nepean Highway",
     "suburb": "Chelsea",
     "lat": -38.053744,
     "lng": 145.116223,
@@ -846,6 +882,7 @@
   {
     "id": "permas-way-truganina",
     "name": "Permas Way",
+    "address": "9-19 Permas Way",
     "suburb": "Truganina",
     "lat": -37.81865,
     "lng": 144.74659,
@@ -864,6 +901,7 @@
   {
     "id": "quest-frankston-frankston",
     "name": "Quest Frankston",
+    "address": "Quest Frankston",
     "suburb": "Frankston",
     "lat": -38.137343,
     "lng": 145.124184,
@@ -911,6 +949,7 @@
   {
     "id": "saltbush-court-rowville",
     "name": "Saltbush Court",
+    "address": "7 Saltbush Court",
     "suburb": "Rowville",
     "lat": -37.926955,
     "lng": 145.243554,
@@ -931,6 +970,7 @@
   {
     "id": "spenser-street-st-kilda",
     "name": "Spenser Street",
+    "address": "47 Spenser Street",
     "suburb": "St Kilda",
     "lat": -37.871195,
     "lng": 144.977559,
@@ -952,6 +992,7 @@
   {
     "id": "stud-road-rowville",
     "name": "Stud Road",
+    "address": "1102-1104 Stud Road",
     "suburb": "Rowville",
     "lat": -37.920119,
     "lng": 145.234026,
@@ -972,6 +1013,7 @@
   {
     "id": "stud-road-scoresby",
     "name": "Stud Road",
+    "address": "627-629 Stud Road",
     "suburb": "Scoresby",
     "lat": -37.888433,
     "lng": 145.233317,
@@ -995,6 +1037,7 @@
   {
     "id": "studley-park-road-kew",
     "name": "Studley Park Road",
+    "address": "3 Studley Park Road",
     "suburb": "Kew",
     "lat": -37.807522,
     "lng": 145.027979,
@@ -1046,6 +1089,7 @@
   {
     "id": "terrara-road-vermont",
     "name": "Terrara Road",
+    "address": "Terrara Road",
     "suburb": "Vermont",
     "lat": -37.842275,
     "lng": 145.190265,
@@ -1066,6 +1110,7 @@
   {
     "id": "white-road-wantirna-south",
     "name": "White Road",
+    "address": "4 White Road",
     "suburb": "Wantirna South",
     "lat": -37.87115,
     "lng": 145.236666,
@@ -1089,6 +1134,7 @@
   {
     "id": "ashburn-grove-ashburton",
     "name": "Ashburn Grove",
+    "address": "63 Ashburn Grove",
     "suburb": "Ashburton",
     "lat": -37.869177,
     "lng": 145.079887,
@@ -1103,6 +1149,7 @@
   {
     "id": "david-street-dandenong",
     "name": "David Street",
+    "address": "104 David Street",
     "suburb": "Dandenong",
     "lat": -37.977519,
     "lng": 145.218041,
@@ -1126,6 +1173,7 @@
   {
     "id": "elizabeth-street-doncaster-east",
     "name": "Elizabeth Street",
+    "address": "3 Elizabeth Street",
     "suburb": "Doncaster East",
     "lat": -37.788076,
     "lng": 145.146707,
@@ -1146,6 +1194,7 @@
   {
     "id": "eton-bundoora",
     "name": "Eton",
+    "address": "80B Enterprise Drive",
     "suburb": "Bundoora",
     "lat": -37.68417,
     "lng": 145.07527,
@@ -1166,6 +1215,7 @@
   {
     "id": "eton-ii-bundoora",
     "name": "Eton II",
+    "address": "Eton II",
     "suburb": "Bundoora",
     "lat": -37.684235,
     "lng": 145.074834,
@@ -1211,6 +1261,7 @@
   {
     "id": "eucumbene-drive-ravenhall",
     "name": "Eucumbene Drive",
+    "address": "23-45 Eucumbene Drive",
     "suburb": "Ravenhall",
     "lat": -37.75993,
     "lng": 144.74437,
@@ -1282,6 +1333,7 @@
   {
     "id": "fairbairn-road-sunshine-west",
     "name": "Fairbairn Road",
+    "address": "Fairbairn Road",
     "suburb": "Sunshine West",
     "lat": -37.805313,
     "lng": 144.818303,
@@ -1327,6 +1379,7 @@
   {
     "id": "frankcom-street-blackburn",
     "name": "Frankcom Street",
+    "address": "9 & 11-13 Frankcom Street",
     "suburb": "Blackburn",
     "lat": -37.819191,
     "lng": 145.144214,
@@ -1341,6 +1394,7 @@
   {
     "id": "gladstone-street-kew",
     "name": "Gladstone Street",
+    "address": "19 Gladstone Street",
     "suburb": "Kew",
     "lat": -37.802198,
     "lng": 145.040449,
@@ -1388,6 +1442,7 @@
   {
     "id": "hall-road-carrum-downs",
     "name": "Hall Road",
+    "address": "63 Hall Road",
     "suburb": "Carrum Downs",
     "lat": -38.100567,
     "lng": 145.182844,
@@ -1406,6 +1461,7 @@
   {
     "id": "huntingdale-road-mount-waverley",
     "name": "Huntingdale Road",
+    "address": "124-126 Huntingdale Road",
     "suburb": "Mount Waverley",
     "lat": -37.86133,
     "lng": 145.113155,
@@ -1427,6 +1483,7 @@
   {
     "id": "japaddy-street-mordialloc",
     "name": "Japaddy Street",
+    "address": "28-36 Japaddy Street",
     "suburb": "Mordialloc",
     "lat": -37.989508,
     "lng": 145.103013,
@@ -1474,6 +1531,7 @@
   {
     "id": "jells-road-wheelers-hill",
     "name": "Jells Road",
+    "address": "275-277 Jells Road",
     "suburb": "Wheelers Hill",
     "lat": -37.916108,
     "lng": 145.186433,
@@ -1499,6 +1557,7 @@
   {
     "id": "lilydale-grove-hawthorn-east",
     "name": "Lilydale Grove",
+    "address": "10-16 Lilydale Grove",
     "suburb": "Hawthorn East",
     "lat": -37.822919,
     "lng": 145.046887,
@@ -1546,6 +1605,7 @@
   {
     "id": "maroondah-highway-lilydale",
     "name": "Maroondah Highway",
+    "address": "27 Maroondah Highway",
     "suburb": "Lilydale",
     "lat": -37.757529,
     "lng": 145.340323,
@@ -1569,6 +1629,7 @@
   {
     "id": "merrilong-street-ringwood-east",
     "name": "Merrilong Street",
+    "address": "5 Merrilong Street",
     "suburb": "Ringwood East",
     "lat": -37.816409,
     "lng": 145.250772,
@@ -1589,6 +1650,7 @@
   {
     "id": "montclair-avenue-glen-waverley",
     "name": "Montclair Avenue",
+    "address": "54 Montclair Avenue",
     "suburb": "Glen Waverley",
     "lat": -37.880955,
     "lng": 145.162841,
@@ -1637,6 +1699,7 @@
   {
     "id": "moore-street-moonee-ponds",
     "name": "Moore Street",
+    "address": "15 Moore Street",
     "suburb": "Moonee Ponds",
     "lat": -37.767501,
     "lng": 144.91997,
@@ -1682,6 +1745,7 @@
   {
     "id": "philip-street-heathmont",
     "name": "Philip Street",
+    "address": "2 Philip Street",
     "suburb": "Heathmont",
     "lat": -37.827668,
     "lng": 145.229387,
@@ -1702,6 +1766,7 @@
   {
     "id": "quest-dandenong-dandenong",
     "name": "Quest Dandenong",
+    "address": "Quest Dandenong",
     "suburb": "Dandenong",
     "lat": -37.978252,
     "lng": 145.207984,
@@ -1765,6 +1830,7 @@
   {
     "id": "quest-mont-albert-mont-albert",
     "name": "Quest Mont Albert",
+    "address": "Quest Mont Albert",
     "suburb": "Mont Albert",
     "lat": -37.81587,
     "lng": 145.1074,
@@ -1787,6 +1853,7 @@
   {
     "id": "stud-road-wantirna",
     "name": "Stud Road",
+    "address": "249 Stud Road",
     "suburb": "Wantirna",
     "lat": -37.86089,
     "lng": 145.240085,
@@ -1851,6 +1918,7 @@
   {
     "id": "stud-road-scoresby-2",
     "name": "Stud Road",
+    "address": "737-739 Stud Road",
     "suburb": "Scoresby",
     "lat": -37.896527,
     "lng": 145.233461,
@@ -1906,6 +1974,7 @@
   {
     "id": "toinette-court-doncaster-east",
     "name": "Toinette Court",
+    "address": "7 & 8 Toinette Court",
     "suburb": "Doncaster East",
     "lat": -37.784806,
     "lng": 145.15748,
@@ -1926,6 +1995,7 @@
   {
     "id": "lower-plenty-road-viewbank",
     "name": "Lower Plenty Road",
+    "address": "470 Lower Plenty Road",
     "suburb": "Viewbank",
     "lat": -37.73021,
     "lng": 145.09095,
@@ -1940,6 +2010,7 @@
   {
     "id": "mackenzie-street-melbourne",
     "name": "Mackenzie Street",
+    "address": "27-39 Mackenzie Street",
     "suburb": "Melbourne",
     "lat": -37.80763,
     "lng": 144.96694,
@@ -1995,6 +2066,7 @@
   {
     "id": "renshaw-street-doncaster-east",
     "name": "Renshaw Street",
+    "address": "Renshaw Street",
     "suburb": "Doncaster East",
     "lat": -37.79391,
     "lng": 145.14396,
@@ -2009,6 +2081,7 @@
   {
     "id": "robertswood-close-doncaster-east",
     "name": "Robertswood Close",
+    "address": "Robertswood Close",
     "suburb": "Doncaster East",
     "lat": -37.76915,
     "lng": 145.16667,
@@ -2023,6 +2096,7 @@
   {
     "id": "snell-grove-oak-park",
     "name": "Snell Grove",
+    "address": "71 Snell Grove",
     "suburb": "Oak Park",
     "lat": -37.7176,
     "lng": 144.92429,
@@ -2037,6 +2111,7 @@
   {
     "id": "thames-street-box-hill",
     "name": "Thames Street",
+    "address": "71 Thames Street",
     "suburb": "Box Hill",
     "lat": -37.81369,
     "lng": 145.12359,

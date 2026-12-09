@@ -82,7 +82,7 @@ Each point is placed at the building's street address, geocoded with OpenStreetM
 
 ## Data privacy
 
-Points are at building level. Street numbers were used only to find each position and are not stored in this repository. Lot counts (as at 7 December 2026) and current-year budget figures as at 9 December 2026 are shown, with past years marked. The project does not include street numbers, plan or title numbers, owner names, manager names, or photographs.
+Points are at building level. Each building is labelled with its street address, number first (for example "2 Archibald Street"), using the street number from the company owners-corporation list as at 7 December 2026. Where that list gives no street number, the label is the street name only. Lot counts (as at 7 December 2026) and current-year budget figures as at 9 December 2026 are shown, with past years marked. The project does not include plan or title numbers, owner names, manager names, or photographs.
 
 Building footprints © OpenStreetMap contributors, available under the Open Database Licence.
 

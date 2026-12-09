@@ -108,10 +108,15 @@ function polygonFeature(properties, ring) {
   };
 }
 
+function displayName(building) {
+  return building.address || building.name;
+}
+
 function sharedProps(building) {
   return {
     id: building.id,
     name: building.name,
+    address: displayName(building),
     suburb: building.suburb,
     type: building.type,
     storeys: building.storeys,
@@ -533,6 +538,7 @@ function filteredBuildings() {
     }
     return (
       item.name.toLowerCase().includes(query) ||
+      displayName(item).toLowerCase().includes(query) ||
       item.suburb.toLowerCase().includes(query)
     );
   });
@@ -553,7 +559,7 @@ function renderList() {
         "\" class=\"" +
         on.trim() +
         "\"><span class=\"item-name\">" +
-        escapeHtml(item.name) +
+        escapeHtml(displayName(item)) +
         "</span><span class=\"item-sub\">" +
         escapeHtml(item.suburb) +
         "</span><span class=\"item-kind\">" +
@@ -594,7 +600,7 @@ function setFocusSource() {
 
 function openModel(building) {
   const panel = document.getElementById("model-panel");
-  document.getElementById("model-title").textContent = building.name;
+  document.getElementById("model-title").textContent = displayName(building);
   document.getElementById("model-suburb").textContent = building.suburb;
   document.getElementById("model-type").textContent = typeLabel(building.type);
   fillModelFacts(building);
